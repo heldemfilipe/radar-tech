@@ -1,43 +1,6 @@
 {
  "episodios": [
   {
-   "data": "2026-11-28",
-   "gerado_em": "2026-11-28T14:36:47-03:00",
-   "noticias": [
-    {
-     "titulo": "Como a inteligência artificial está acelerando ports não oficiais de jogos",
-     "link": "https://canaltech.com.br/games/como-a-inteligencia-artificial-esta-acelerando-ports-nao-oficiais-de-jogos/"
-    },
-    {
-     "titulo": "SpaceX autorizada a lançar UM MILHÃO de satélites de IA",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU2pOdl9HdVdaR1NReDNzY1NseVotNlVmdGJOcWJNSlJNTEFvMWxsc3VSR3ZZWC0wY09fb2QyUjVHUDdvcDBJVVB0d1lSNlg4aXdXaDNDQ3lYVXRtUVBaTEVocDd0RmZ0SC1SVUVFV0RMMDhMNTlpNTF0UEVhRlp2VGVRRlJnTU1QNm5J?oc=5"
-    },
-    {
-     "titulo": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
-     "link": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
-    },
-    {
-     "titulo": "Metaphor: ReFantazio com SteelBook para Switch 2 cai 41% no PIX na Amazon",
-     "link": "https://canaltech.com.br/games/metaphor-refantazio-com-steelbook-para-switch-2-cai-41-no-pix-na-amazon/"
-    },
-    {
-     "titulo": "STF: Dino suspende emendas parlamentares de Flávio Bolsonaro",
-     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/stf-dino-suspende-emendas-parlamentares-de-flavio-bolsonaro"
-    },
-    {
-     "titulo": "Chatgpt para android pode ficar quase tao util quanto o gemini indica vazamento",
-     "link": "https://www.estadao.com.br/tecmundo/produto-e-review/chatgpt-para-android-pode-ficar-quase-tao-util-quanto-o-gemini-indica-vazamento/"
-    }
-   ],
-   "roteiro": "CLARA: Tem sábado que parece que o relógio emperrou, mas a tecnologia não descansa nem pra tomar um cafezinho frio. Tá no ar a edição de hoje do seu podcast diário de tecnologia, sábado, 28 de novembro de 2026. Eu sou a Clara, e tô por aqui com a voz macia e o radar bem ajustado pra te contar o que realmente importa.\nANA: E eu sou a Ana. Chegando com aquela intensidade de quem não tem paciência pra release oficial, pronta pra destrinchar o que tá rolando nos bastidores desse ecossistema.\nCLARA: E hoje a nossa pauta tá com aquela energia de quem comprou passagem só de ida, porque o mundo das inteligências artificiais e dos códigos resolveu dar uma acelerada daquelas bem no fim de semana.\nANA: Pois é, e olha que o buraco é mais embaixo do que parece... porque quando as gigantes resolvem mexer nos bastidores da nossa rotina, até o jeito de jogar videogame ou treinar modelos ganha um ritmo completamente inédito.\n---\nANA: E a nossa manchete de hoje mergulha direto na velocidade assustadora com que a inteligência artificial tá atropelando a paciência dos estúdios. Os ports não oficiais de jogos, que antes levavam anos de engenharia reversa para sair dos consoles e rodar no computador, agora estão pipocando em questão de semanas ou até dias com a ajuda de IA.\nCLARA: É uma corrida maluca pelo ego digital. O programador quer ser o herói da comunidade e usa ferramentas avançadas para dissecar códigos complexos que empresas como Nintendo ou Rockstar gastam milhões para proteger.\nANA: O problema é que essa facilidade toda escancara a fragilidade da segurança atual. O que antes exigia um exército de desenvolvedores dedicados agora vira projeto de fim de semana, provando que nenhuma muralha digital resiste quando a IA resolve funcionar como chave mestre.\nCLARA: Exato, meu bem. E pensar que tem estúdio que gasta uma década polindo cada pixel para ver a obra de arte ser desmontada e adaptada antes mesmo da ressaca do lançamento passar.\n---\nANA: Indo direto para a nossa área de infraestrutura e nuvem, a Google resolveu dar um nó na concorrência ao turbinar o seu framework MaxText com estratégias avançadas de paralelismo de contexto para treinar modelos gigantescos em Cloud TPUs.\nCLARA: É a engenharia lidando com o peso da própria ambição. Como as janelas de contexto estão explodindo para milhões de tokens para dar conta de repositórios inteiros de código ou horas de vídeo, o gargalhp principal deixou de ser o processamento puro e virou a memória de alta largura de banda.\nANA: Exatamente, Clara. A grande sacada ali foi implementar estratégias como o Ring Attention para distribuir sequências gigantescas entre vários chips sem deixar o sistema engasgar na primeira parede de dados.\n---\nANA: No universo dos games, a ressaca da Black Friday trouxe uma trégua bem-vinda para quem coleciona mídia física no Nintendo Switch 2. O aclamado Metaphor: ReFantazio na versão com SteelBook despencou mais de quarenta por cento no pagamento à vista na Amazon.\nCLARA: Uma beleza para quem garantiu o console novo e agora precisa rechear a estante sem deixar a conta bancária chorando no canto. É o tipo de desconto que faz até quem prefere o formato digital repensar os hábitos de consumo.\n---\nANA: No ecossistema mobile, o ChatGPT da OpenAI deu sinais claros de que quer roubar o protagonismo do Gemini no Android. Linhas de código descobertas no aplicativo mostram que o assistente está ganhando permissões profundas para controlar reprodução de mídia, ler telas e executar tarefas de forma autônoma.\nCLARA: A disputa pelo controle da tela do nosso celular tá ficando pessoal. Se antes o chatbot servia só para responder textinho bonitinho, agora ele quer ser o dono da casa, gerenciando chamadas e espiando o contexto do que a gente vê.\n---\nANA: Entrando no tabuleiro da política em Brasília, o noticiário foi dominado pelos desdobramentos de declarações e ajustes no primeiro escalão. O presidente Lula pediu desculpas publicamente após repercussão negativa de uma fala sobre o ex-presidente Fernando Henrique Cardoso durante live com estudantes e aliados.\nCLARA: E na esteira das articulações econômicas, o nome de Luiz Carlos Trabuco seguiu no centro dos debates sobre os rumos do Ministério da Fazenda, enquanto no Congresso a tramitação de emendas e regras orçamentárias continua exigindo fôlego redobrado da base governista para fechar as contas de 2027.\n---\nANA: Para fechar a nossa rodada rápida, a SpaceX foi autorizada a seguir com planos ambiciosos de lançamento de satélites voltados para infraestrutura de IA em órbita.\nCLARA: Enquanto isso, a CISA incluiu novas falhas ativamente exploradas em sua lista de vulnerabilidades urgentes, obrigando equipes de segurança a correrem contra o tempo.\nANA: E o Google Cloud liberou a disponibilidade geral do Azure AI Gateway para governar acessos a modelos em múltiplos provedores.\n---\nCLARA: Ana, me conta uma coisa. Com essa história do Google enfiando estratégias complexas de paralelismo de contexto no MaxText para treinar modelos gigantes, como é que a gente traduz essa sopa de letrinhas para quem gerencia infraestrutura todo dia?\nANA: Imagina que treinar uma inteligência artificial com milhões de tokens é como tentar ler uma enciclopédia inteira de uma só vez, onde cada frase depende da anterior. Em vez de entulhar todas as palavras na memória de um chip só e travar o sistema por falta de espaço, o paralelismo de contexto funciona como uma mesa de trabalho gigante dividida entre vários especialistas, onde cada um lê um pedaço do livro e passa o recado para o vizinho na velocidade da luz.\n---\nCLARA: E com essa mesa de trabalho dividida e o código rodando solto, a gente vai fechando a edição de hoje, lembrando que a tecnologia não dorme nunca e a gente tá sempre por aqui para decodificar o caos.\nANA: Exato. E eu fico por aqui, te esperando na próxima.",
-   "manchete": "",
-   "audio_ok": true,
-   "apresentadores": [
-    "Ana",
-    "Clara"
-   ]
-  },
-  {
    "data": "2026-11-29",
    "gerado_em": "2026-11-29T14:51:03-03:00",
    "noticias": [
@@ -2650,6 +2613,51 @@
    "apresentadores": [
     "Clara",
     "Ana"
+   ]
+  },
+  {
+   "data": "2026-12-06",
+   "gerado_em": "2026-12-06T14:54:31-03:00",
+   "noticias": [
+    {
+     "titulo": "Sua banda larga está lenta? Brasil terá velocímetro oficial",
+     "link": "https://tecnoblog.net/noticias/sua-banda-larga-esta-lenta-brasil-tera-velocimetro-oficial/"
+    },
+    {
+     "titulo": "Site oficial da G.Skill foi hackeado para distribuir malware",
+     "link": "https://www.adrenaline.com.br/seguranca/site-oficial-da-g-skill-foi-hackeado-para-distribuir-malware/"
+    },
+    {
+     "titulo": "YouTube is demonetizing AI music",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+    },
+    {
+     "titulo": "[Launched] Generally Available: Configure server information exposure in Azure Application Gateway",
+     "link": "https://azure.microsoft.com/updates?id=582734"
+    },
+    {
+     "titulo": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+     "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/"
+    },
+    {
+     "titulo": "Yo, one of the most pointless apps ever, is back",
+     "link": "https://www.theverge.com/tech/1050940/yo-social-app-back"
+    },
+    {
+     "titulo": "DeepSeek may stop releasing its most powerful AI models as open weights",
+     "link": "https://thenextweb.com/news/deepseek-open-weights-safety-policy-frontier-models"
+    },
+    {
+     "titulo": "STF forma maioria para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/06/stf-maioria-lei-dosimetria.ghtml"
+    }
+   ],
+   "roteiro": "LEO: O domingo costuma pedir silêncio, mas os servidores continuam roncando alto nos bastidores. tá no ar a edição de hoje do seu podcast diário de tecnologia, domingo, 6 de dezembro de 2026. Eu sou o Leo, pronto pra puxar o freio de mão dos boatos e botar ordem no que realmente virou notícia nas últimas vinte e quatro horas.\n\nANA: E eu sou a Ana. Chegando com aquele olhar cirúrgico pra te mostrar que, enquanto você descansava, as plataformas de streaming decidiram fechar a torneira do dinheiro fácil pras inteligências artificiais.\n\nLEO: Pois é, a farra das faixas sintéticas parece ter encontrado um paredão de concreto bem no cofre do YouTube.\n\nANA: A plataforma anunciou que cortou de vez os pagamentos de royalties de assinaturas do YouTube Music e do plano Premium pra qualquer música gerada inteiramente por IA. As faixas ainda podem faturar com anúncios comuns por enquanto, mas foram chutadas pra fora da partilha do bolo pago pelos assinantes.\n\nLEO: Isso mexe na espinha dorsal desse mercado. Já tinha artista pequeno revoltado com a enxurrada de faixas vazias entupindo playlist pra caçar centavos. Se você corta a grana das assinaturas, que é de onde vinha o filé mignon da receita recorrente, o incentivo pra criar fazenda de música sintética derrete.\n\nANA: E tem um movimento coordenado aí. A Universal Music Group entrou junto no anúncio porque o Google também lançou uma ferramenta pra detectar e derrubar clones de vozes cantadas. O Tidal já tinha avisado que vai varrer quase trinta milhões de faixas de IA da plataforma. O recado é cristalino: a música gerada por algoritmo tá sendo empurrada pra sarjeta do streaming musical.\n\nLEO: Quem tentava montar carreira fantasma vai ter que procurar outra fonte de renda. O ouvinte que paga assinatura mensal quer talento humano, não um monte de ruído sintético diluindo a fatura dos artistas de verdade.\n\n---\n\nLEO: Pulando da indústria fonográfica pros bastidores da infraestrutura, a Microsoft soltou uma novidade que parece pequena na tela, mas resolve uma dor de cabeça clássica de segurança.\n\nANA: O Azure Application Gateway agora permite, em disponibilidade geral, desativar totalmente os cabeçalhos HTTP que identificam o servidor, além de limpar as páginas de erro padrão. Parece só um detalhe estético, mas esconder qual software e versão estão respondendo na ponta é o primeiro mandamento pra frustrar varreduras maliciosas.\n\nLEO: É o básico bem feito. Se o invasor não sabe de primeira se o seu balanceador é um Azure ou um Nginx, ele gasta muito mais tempo e recurso pra tentar descobrir qual brecha explorar. Sem contar que a Microsoft também oficializou o suporte a ferramentas locais no Azure Local, levando o GitHub Enterprise pra rodar em nuvem privada soberana.\n\nANA: Essa blindagem do perímetro conversa direto com o que a gente comentou ontem sobre a corrida da segurança. As empresas estão correndo pra fechar qualquer fresta de informação antes que ferramentas automatizadas encontrem uma porta aberta.\n\n---\n\nLEO: Agora, quem tomou um banho de água fria sem aviso prévio foi a comunidade indie de games. O Steam cancelou uma edição do famoso festival de demos, o Next Fest, e deixou centenas de estúdios sem chão pro início de 2027.\n\nANA: Para quem produz jogos de forma independente, esse festival é quase uma questão de sobrevivência financeira. É a vitrine oficial da Valve onde milhares de jogadores testam versões preliminares e colocam os títulos nas listas de desejos.\n\nLEO: Ficar quatro meses a mais esperando pra ter visibilidade pode quebrar um estúdio pequeno que já tá operando no limite do orçamento. A Valve alegou que a avalanche de lançamentos tá incontrolável, mas transferir essa conta pros desenvolvedores mais frágeis é um golpe pesado no ecossistema.\n\nANA: Quando uma plataforma monopoliza a atenção dos jogadores e decide, do nada, puxar a tomada da principal vitrine dos pequenos, ela expõe a fragilidade de todo o mercado independente.\n\n---\n\nLEO: E pra quem depende da conexão no celular ou na fibra pra trabalhar, a Anatel resolveu dar uma arma oficial na mão do consumidor brasileiro.\n\nANA: A agência reguladora tá preparando o lançamento de um velocímetro oficial de banda larga. A proposta é que as medições feitas pelo aplicativo sirvam como evidência jurídica e regulatória incontestável na hora de abrir reclamações formais ou renegociar contratos por lentidão da internet.\n\nLEO: Finalmente uma ferramenta que não fica no jogo de empurra das operadoras. Sabe quando você liga no suporte e o atendente diz que na central tá tudo normal? Ter um registro certificado pela própria agência quebra esse argumento na hora e obriga o provedor a entregar os megabits prometidos.\n\nANA: É dar dentes ao consumidor. Medir velocidade todo mundo mede, mas ter um laudo com peso legal na mão equilibra uma disputa que sempre foi muito desigual.\n\n---\n\nLEO: No radar político deste domingo, o Supremo Tribunal Federal formou maioria para validar a chamada Lei da Dosimetria.\n\nANA: O julgamento, que ocorre em ambiente virtual, alcançou seis votos a favor da constitucionalidade da lei aprovada pelo Congresso em dezembro do ano passado. O ministro Alexandre de Moraes, relator da matéria, defendeu que o Legislativo atuou dentro de suas atribuições ao revisar regras do concurso de crimes e fixação de penas.\n\nLEO: O voto decisivo pra formar a maioria veio do ministro Flávio Dino, que concordou com a validade geral do texto, embora tenha apontado falhas técnicas pontuais na redação aprovada pelos parlamentares.\n\nANA: Na prática, a aplicação da lei não é automática e dependerá de análise individual pelo Judiciário, mas abre caminho para reduzir penas de mais de quatrocentas pessoas condenadas pelos atos de oito de janeiro, incluindo o ex-presidente Jair Bolsonaro. Parlamentares governistas que contestavam a norma sustentavam que a medida representaria uma anistia velada, enquanto o relator destacou que ajustes no cálculo penal cabem ao parlamento e não ferem a Constituição.\n\n---\n\nLEO: E tem mais coisas rápidas acontecendo pelo mapa da tecnologia que merecem um olhar atento.\n\nANA: O site oficial da G.Skill foi invadido por criminosos que infectaram os links de download do software de controle de luzes RGB com malware. Quem baixou utilitários da marca recentemente deve rodar uma varredura profunda no sistema imediatamente.\n\nLEO: Enquanto isso, a DeepSeek publicou uma atualização nos seus protocolos de segurança indicando que pode deixar de abrir os pesos dos seus modelos mais avançados, quebrando a tradição do laboratório chinês de entregar código aberto irrestrito ao mercado.\n\nANA: E o lendário aplicativo Yo, aquele que viralizou dez anos atrás apenas com a função de enviar a palavra \"yo\" pros amigos, foi relançado discretamente para os smartphones modernos, tentando ressuscitar a era da pura simplicidade nas notificações.\n\n---\n\nLEO: Quando você falou do balanceador do Azure escondendo a assinatura do servidor pra não entregar de bandeja o sistema pras ameaças, me veio à cabeça aquele jargão que os times de segurança vivem usando... o tal do reconhecimento de infraestrutura, ou fingerprinting.\n\nANA: Pensa numa pessoa andando na rua à noite com uma camiseta que estampa em letras garrafais a marca da fechadura da casa dela e o ano de fabricação. Quem passa nem liga, mas quem tiver a gazua certa pra aquele modelo específico sabe exatamente como invadir com facilidade.\n\nLEO: O invasor já sabe o ponto fraco sem precisar fazer força.\n\nANA: Exatamente. O fingerprinting é quando um atacante bate na sua porta e o seu servidor responde educadamente dizendo o nome do software, o sistema operacional e o número da versão que tá rodando. Ao desligar essa resposta padrão, você tira a camiseta e vira uma porta lisa, sem marca visível, forçando o intruso a perder tempo no escuro.\n\n---\n\nLEO: Pois é, entre plataformas cortando o oxigênio das IAs genéricas e a segurança fechando as frestas do servidor, o domingo provou que a blindagem tá na ordem do dia em todas as frentes digitais.\n\nANA: Porque no fim das contas, seja pra proteger a sua música ou o seu código, quem não esconde suas fraquezas acaba virando estatística na mão dos outros.",
+   "manchete": "YouTube corta repasse de assinaturas para músicas geradas por IA",
+   "audio_ok": true,
+   "apresentadores": [
+    "Ana",
+    "Leo"
    ]
   }
  ]
