@@ -1,59 +1,6 @@
 {
  "episodios": [
   {
-   "data": "2026-11-30",
-   "gerado_em": "2026-11-30T19:30:33-03:00",
-   "noticias": [
-    {
-     "titulo": "Anthropic adia lançamento de seu próximo LLM para janeiro",
-     "link": "https://www.mobiletime.com.br/noticias/30/11/2026/anthropic-llm-adiado/"
-    },
-    {
-     "titulo": "Valve cancels its next Steam Next Fest amid a glut of AI-aided demos",
-     "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
-    },
-    {
-     "titulo": "Amazon’s Microsoft Office rival lets AI edit alongside you – with its own cursor",
-     "link": "https://www.zdnet.com/tech/aws-quick-agentic-ai-microsoft-office-rival/"
-    },
-    {
-     "titulo": "Apple fecha acordo para ter notícias na Siri AI",
-     "link": "https://www.mobiletime.com.br/noticias/30/11/2026/apple-siri-ai-noticias/"
-    },
-    {
-     "titulo": "GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week",
-     "link": "https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-series-playtime-in-its-launch-week"
-    },
-    {
-     "titulo": "Cisco e AWS lançam solução de cibersegurança com IA agêntica",
-     "link": "https://telesintese.com.br/cisco-e-aws-lancam-solucao-de-ciberseguranca-com-ia-agentica/"
-    },
-    {
-     "titulo": "Lula anuncia Geraldo Alckmin como ministro da Segurança Pública",
-     "link": "https://g1.globo.com/politica/noticia/2026/11/30/lula-anuncia-geraldo-alckmin-como-ministro-da-seguranca-publica.ghtml"
-    },
-    {
-     "titulo": "Primeira Turma do STF tem maioria para manter medidas cautelares impostas a Flávio Bolsonaro",
-     "link": "https://g1.globo.com/politica/noticia/2026/11/30/primeira-turma-do-stf-tem-maioria-para-manter-medidas-cautelares-impostas-a-flavio-bolsonaro.ghtml"
-    },
-    {
-     "titulo": "\"Our costs keep going up\": JetBrains hikes IDE prices again, by up to 38% in 16 months",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QU3VnYU9Fbk45WGpRWDF1NE5jckVnbWY5d2RNWWFONlJCY3BOOTlhWnVZbGlvVGxsWGU2ejRkNlFlWWFKT3lkWmlSQTBqS0dQa3Y4akRvaW9hYU9udmROdTBEbmQwQlFTWWVKU1pTaw?oc=5"
-    },
-    {
-     "titulo": "TikTok supera Google como ponto de partida para compras online entre jovens brasileiros",
-     "link": "https://www.mobiletime.com.br/noticias/30/11/2026/tiktok-supera-google/"
-    }
-   ],
-   "roteiro": "LEO: O café tá forte, a fofoca de tecnologia tá mais quente ainda e o microfone já tá tinindo. tá no ar a edição de hoje do seu podcast diário de tecnologia, segunda-feira, 30 de novembro de 2026. Eu sou o Leo, puxando a cadeira e trazendo aquela energia pra gente começar a semana no ritmo certo.\nANA: E eu sou a Ana... Chegando devagar, mas com aquele olhar que enxerga cada entrelinha e não deixa passar nenhum detalhe importante dos bastidores.\nLEO: Sabe o que eu adoro na segunda-feira? A gente acorda achando que as empresas vão ter piedade da nossa saúde mental, e elas já chegam jogando bomba no nosso colo.\nANA: Piedade é um conceito que a indústria de inteligência artificial desconhece, Leo. Hoje a nossa conversa é sobre quem resolveu puxar o freio de mão antes que o trem saia dos trilhos de vez.\n---\nLEO: Pois é, enquanto o mundo todo corre pra lançar modelo novo como se fosse pão quente, a Anthropic fez exatamente o oposto e pegou o mercado de surpresa. Os caras simplesmente adiaram o pré-treinamento da próxima geração do Claude em seis semanas. O que aconteceu pra uma gigante resolver dar esse passo pra trás?\nANA: A explicação do CEO Dario Amodei vem recheada de cautela estratégica. Eles identificaram dezoito mil falhas de segurança nos sistemas internos durante os testes. Nada crítico ou alarmante, segundo a empresa, mas o bastante pra deslocar cem engenheiros exclusivamente pra criar barreiras de contenção. A Anthropic quer evitar vazamento de propriedade intelectual e garantir que a IA não ganhe autonomia indesejada antes do tempo.\nLEO: Cara, adiar um lançamento de novembro pra janeiro, quando você acabou de abrir capital e tem acionista cobrando resultado todo dia, é uma facada no próprio peito. Tem que ter muita coragem ou um medo gigante do que tá vindo por aí.\nANA: E o movimento não parou por aí. Além de adiar o treino, a Anthropic foi a público defender que governos exijam auditorias externas compulsórias e um período de quarentena de até noventa dias antes do lançamento de qualquer IA de fronteira. A OpenAI veio no vácuo pedindo limites pra superinteligência, mas sem a mesma disposição pra aceitar supervisão estatal. No fundo, é uma guerra pela narrativa de quem é mais responsável enquanto a tecnologia avança rápido demais.\n---\nLEO: Falando em tecnologia avançada, a AWS abriu a conferência re:Invent hoje mandando um recado direto pra concorrência. Eles atualizaram a suíte AWS Quick pra incluir editores de texto, planilhas e apresentações que já nascem pensados pra agentes de inteligência artificial.\nANA: E o detalhe que me chama atenção nessa arquitetura é o conceito de colaboração direta. Em vez do agente de IA ser só um botão na barra lateral pra gerar texto, ele ganha um cursor próprio dentro do documento. Ele lê, comenta e altera dados ao vivo ao seu lado, exatamente como se fosse um colega de trabalho dividindo a mesma tela.\nLEO: Eu já fico imaginando a bagunça de ver um cursor fantasma mexendo na minha planilha de custos... Mas a Amazon garantiu que edições estruturais exigem aprovação prévia. E olha, falando em agência autônoma, lembra que ontem a gente comentou como era perigoso deixar agentes de IA sem isolamento de identidade na nuvem? A Cisco e a AWS aproveitaram a re:Invent pra lançar o Splunk SecOps on AWS, usando agentes pra investigar e responder ameaças em tempo de máquina.\nANA: A grande virada do Splunk SecOps é tentar resolver o cansaço dos times de infraestrutura com o volume insano de alertas diários. Esses agentes fazem a triagem e correlacionam eventos usando o padrão aberto de dados de segurança. A diferença é que a decisão final de bloquear um tráfego ou isolar uma máquina continua na mão do analista humano. É a automação servindo de filtro, e não de chefe.\n---\nLEO: Mudando totalmente de canal, saiu o relatório de engajamento da Circana e os números da semana de estreia do GTA 6 no PlayStation 5 e no Xbox Series são simplesmente inacreditáveis. O jogo sozinho respondeu por mais de quarenta por cento de todo o tempo jogado em consoles no mundo inteiro.\nANA: É um monopólio temporário de atenção. Pra você ter uma ideia da desproporção, nenhum outro título na indústria conseguiu abocanhar mais de sete por cento do tempo de jogo na mesma semana. Na PSN americana, cinquenta e oito por cento de todos os usuários ativos jogaram o título da Rockstar, com uma média de mais de vinte horas por pessoa em poucos dias.\nLEO: O pessoal não dormiu, não trabalhou e só viveu em Vice City. Isso explica o pânico de vários estúdios que preferiram adiar os próprios lançamentos pra não serem triturados por esse rolo compressor. GTA 6 virou o centro gravitacional dos videogames.\n---\nLEO: No mundo dos celulares, a Apple deu um passo importante pra tentar tirar o atraso da Siri AI em relação aos concorrentes. A empresa fechou acordos de licenciamento de conteúdo com grandes veículos de imprensa global, como BBC, CNN, Associated Press e The Washington Post.\nANA: É a busca por contexto em tempo real sem cair no buraco das alucinações. Em vez da Siri tentar adivinhar respostas vasculhando a web sem critério, ela passa a consumir feeds estruturados de fontes jornalísticas checadas. Isso garante respostas precisas sobre acontecimentos de última hora e blinda a Apple contra processos de direitos autorais que outras empresas de IA estão enfrentando.\nLEO: É o tipo de movimento sóbrio que a gente espera da Apple. Em vez de prometer uma inteligência que inventa fatos, eles pagam quem produz informação de qualidade pra garantir que a assistente do iPhone não fale besteira no seu ouvido.\n---\nLEO: Entrando no bloco de política, o Palácio do Planalto anunciou hoje a indicação do vice-presidente Geraldo Alckmin para comandar o novo Ministério da Segurança Pública. A criação da pasta ocorre após a aprovação da PEC da Segurança pelo Congresso Nacional.\nANA: O objetivo da nova estrutura ministerial é centralizar a inteligência, o planejamento e o combate a facções criminosas e milícias, reforçando a integração entre as forças policiais federais, estaduais e municipais. Alckmin, que já governou o estado de São Paulo por catorze anos, deve acumular o comando da nova pasta com a Vice-Presidência da República.\nLEO: E ainda em Brasília, a Primeira Turma do Supremo Tribunal Federal formou maioria para manter as medidas cautelares impostas ao senador Flávio Bolsonaro.\nANA: A decisão do colegiado mantém a retenção do passaporte e a proibição de contato com outros investigados no processo. As restrições foram aplicadas pelo ministro Alexandre de Moraes e confirmadas pelos demais integrantes da Primeira Turma em julgamento no plenário virtual.\n---\nLEO: Hora de acelerar o ritmo com a nossa rodada rápida de notícias. E o bolso dos desenvolvedores vai sentir: a JetBrains anunciou mais um reajuste de preços nas suas IDEs.\nANA: É o segundo aumento em dezesseis meses, acumulando uma alta de até trinta e oito por cento no valor das assinaturas do IntelliJ e do PyCharm. A empresa justificou a alta apontando a inflação e os custos crescentes de infraestrutura.\nLEO: E tem mudança nos hábitos de consumo no Brasil: uma pesquisa apontou que vinte por cento dos jovens entre dezesseis e vinte e quatro anos já usam o TikTok como ponto de partida pra fazer compras online.\nANA: O aplicativo da ByteDance ultrapassou o próprio Google nessa faixa etária, mostrando que a descoberta de produtos no e-commerce migrou definitivamente pras redes de vídeo curto.\nLEO: Pra fechar a rodada, a Valve tomou uma decisão drástica e cancelou a próxima edição do festival de demos Steam Next Fest.\nANA: O motivo foi o volume incontrolável de jogos enviados com conteúdo gerado por inteligência artificial. A equipe de curadoria da Valve declarou que o processo de revisão manual não deu conta de filtrar a enxurrada de projetos automatizados.\n---\nLEO: Sabe, Ana, você comentou agorinha sobre a Siri buscar notícias checadas pra não alucinar nas respostas, e o pessoal de infra vive usando o termo grounding pra descrever esse processo. Mas pra quem tá ouvindo, a palavra soa meio abstrata. Como é que cê explica essa ancoragem sem complicação?\nANA: Imagina um estudante inteligentíssimo fazendo uma prova de memória. Ele sabe de tudo um pouco, mas se você fizer uma pergunta muito específica sobre o dia de hoje, ele pode inventar uma resposta confiável só pra não deixar em branco. O grounding de IA é como entregar o jornal desta manhã aberto na mesa dele antes de responder. Você ancora o modelo em fatos reais e recentes, forçando a resposta a se basear exclusivamente naquele documento confiável em vez da imaginação dele.\nLEO: Entendi. É como dar uma cola permitida e atualizada pro sistema não viajar na maionese.\nANA: Perfeito. Sem essa ancoragem, o modelo responde com base em dados antigos do treinamento. Com o grounding, você conecta a inteligência a fontes vivas, sejam dados do seu banco corporativo ou portais de notícias em tempo real.\n---\nLEO: E com essa aula de como manter as IAs com os pés no chão, a gente vai encerrando a edição de hoje. Nós vimos desde a pausa estratégica da Anthropic até o GTA 6 monopolizando os consoles do planeta. Valeu demais pela parceria, Ana!\nANA: Eu que agradeço, Leo. Fazer tecnologia ter sentido e charme é a nossa especialidade. Uma ótima semana pra todo mundo e até amanhã.",
-   "manchete": "Anthropic adia treino de novo modelo de IA em 6 semanas por segurança",
-   "audio_ok": true,
-   "apresentadores": [
-    "Ana",
-    "Leo"
-   ]
-  },
-  {
    "data": "2026-12-01",
    "gerado_em": "2026-12-01T02:51:08-03:00",
    "noticias": [
@@ -2657,6 +2604,43 @@
    "audio_ok": true,
    "apresentadores": [
     "Ana",
+    "Leo"
+   ]
+  },
+  {
+   "data": "2026-12-08",
+   "gerado_em": "2026-12-08T01:22:17-03:00",
+   "noticias": [
+    {
+     "titulo": "CIDE-Digital: governo propõe 5% sobre a receita bruta das big techs",
+     "link": "https://www.mobiletime.com.br/noticias/07/12/2026/cide-digital-5-porcento/"
+    },
+    {
+     "titulo": "Samsung Galaxy A58 renders leak",
+     "link": "https://www.gsmarena.com/samsung_galaxy_a58_renders_leak-news-75808.php"
+    },
+    {
+     "titulo": "New York Times compra o Letterboxd por R$ 1,9 bilhão",
+     "link": "https://tecnoblog.net/noticias/new-york-times-compra-o-letterboxd-por-r-19-bilhao/"
+    },
+    {
+     "titulo": "Reino Unido proibirá menores de 16 anos nas redes sociais em 2027",
+     "link": "https://www.poder360.com.br/poder-internacional/reino-unido-proibira-menores-de-16-anos-nas-redes-sociais-em-2027/"
+    },
+    {
+     "titulo": "AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys",
+     "link": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    },
+    {
+     "titulo": "Fim da escolha entre modo qualidade e desempenho? PS6 pode alcançar 4K a 120 FPS",
+     "link": "https://www.adrenaline.com.br/games/fim-da-escolha-entre-modo-qualidade-e-desempenho-ps6-pode-alcancar-4k-a-120-fps/"
+    }
+   ],
+   "roteiro": "LEO: O café tá fresco e a semana resolveu acelerar o passo logo cedo. tá no ar a edição de hoje do seu podcast diário de tecnologia, terça-feira, 8 de dezembro de 2026. Eu sou o Leo, puxando a cadeira pra destrinchar o que realmente importa nas últimas vinte e quatro horas.\n\nCLARA: E eu sou a Clara. Chegando com aquele tom macio e sem pressa pra te mostrar os bastidores do que tá movimentando o nosso mundinho digital.\n\nLEO: E a gente começa direto pelo Reino Unido, porque o governo de lá resolveu peitar as grandes plataformas sociais com uma canetada histórica.\n\nCLARA: O primeiro-ministro Andy Burnham anunciou que menores de dezesseis anos vão ficar proibidos de ter contas em redes sociais a partir de vinte e seis de maio do ano que vem. A medida mira gigantes como YouTube, TikTok, Instagram e X, exigindo checagem rígida de idade e ameaçando as empresas com multas de até dezoito milhões de libras ou dez por centos da receita global.\n\nLEO: É uma virada de mesa pesada. O argumento oficial é colocar o bem-estar mental das crianças acima dos lucros bilionários dos algoritmos que prendem a atenção com feed infinito.\n\nCLARA: Só que a prática vai ser um inferno logístico pras empresas, que terão até maio para se adequar, enquanto o governo britânico tenta amortecer o impacto investindo centenas de milhões em espaços juvenis offline.\n\n---\n\nLEO: Deixando as redes sociais de lado e descendo pro motor da infraestrutura, a AWS resolveu dar uma repaginada daquelas no Amplify.\n\nCLARA: A plataforma agora foi relançada como um serviço full-stack que agrupa hospedagem web, banco de dados PostgreSQL gerenciado, autenticação e uma API de dados tudo no mesmo plano mensal. A grande sacada é que eles abandonaram a base antiga pra apostar em ferramentas nativas e em automação pensada especificamente para agentes de codificação.\n\nLEO: Pra quem desenvolve, isso significa que cada ramificação do Git ganha um ambiente próprio de backend com banco isolado e migrações automáticas em SQL. O sistema até dorme quando ninguém usa pra economizar recursos, o que é ótimo pro bolso, mas exige cuidado para não deixar o projeto travado no limite.\n\n---\n\nLEO: No mundo dos consoles e da diversão digital, a Sony continua preparando terreno pras próximas gerações de hardware com uma ambição técnica gigantesca.\n\nCLARA: Documentos de patentes recentes mostram que a empresa estuda usar inteligência artificial para alcançar nativamente a marca de quatro mil pixels a cento e vinte quadros por segundo no aguardado PlayStation 6, aposentando de vez a velha escolha entre modo qualidade e desempenho.\n\nLEO: Enquanto o futuro não chega, o presente continua movimentado com grandes produções ganhando espaço fora das telas tradicionais, como a Rockstar doando um arquivo completo de desenvolvimento de Grand Theft Auto 6 para a Biblioteca Nacional da França.\n\n---\n\nLEO: No bolso de quem anda grudado no celular, a Samsung resolveu mexer no tabuleiro dos intermediários com novidades no visual.\n\nCLARA: Os primeiros renders vazados do futuro Galaxy A58 mostram que a fabricante sul-coreana decidiu abandonar o Key Island, aquele relevo na lateral ao redor dos botões de volume que marcou os aparelhos da marca nos últimos anos, voltando a apostar num design de corpo mais tradicional e espesso.\n\nLEO: E quem comprou celular recentemente precisa ficar atento nas configurações do WhatsApp, porque o acúmulo silencioso de mídias e memes enviados por amigos continua devorando gigabytes preciosos de armazenamento interno sem o usuário perceber.\n\n---\n\nLEO: Passando pra nossa pauta de política e economia, o governo federal enviou ao Congresso o novo pacote de ajuste fiscal focado em taxar a alta renda e as grandes empresas de tecnologia.\n\nCLARA: O texto propõe a criação da CIDE Digital, uma contribuição de cinco por cento sobre a receita bruta de plataformas como Google, Meta e Uber, com os recursos carimbados para financiar programas de segurança digital e saúde mental.\n\nLEO: A proposta também mexe com investimentos tradicionais ao propor a cobrança de imposto de renda sobre títulos que antes eram isentos, gerando um debate intenso nos bastidores de Brasília sobre o impacto real nas contas públicas e nos bolsos dos contribuintes.\n\n---\n\nLEO: E pra fechar o bloco com ritmo, tem mais coisa relevante circulando pelo ecossistema.\n\nCLARA: O New York Times fechou a compra da rede social de cinema Letterboxd por cerca de um bilhão e novecentos milhões de reais, prometendo manter a plataforma gratuita.\n\nLEO: E a Administração Federal de Aviação dos Estados Unidos registrou uma expansão histórica com a Blue Origin levantando dez bilhões de dólares em sua primeira rodada externa de captação.\n\n---\n\nLEO: Quando a gente comentou sobre a AWS simplificar a infraestrutura do Amplify usando PostgreSQL nativo e migrações em SQL, me lembrou daquele conceito que os arquitetos adoram citar... o tal do banco de dados gerenciado sem servidor, ou serverless.\n\nCLARA: Pensa num restaurante que contrata garçons apenas nos minutos exatos em que os clientes entram pela porta, pagando só por prato servido, em vez de manter uma equipe inteira ociosa dormindo na cozinha durante a madrugada.\n\nLEO: O custo acompanha exatamente o tamanho da fome da clientela.\n\nCLARA: Na computação é a mesma coisa. O serverless esconde toda a complexidade de alocação de servidores, escalando a capacidade de forma instantânea para cima ou para zero conforme o uso, livrando o desenvolvedor da dor de cabeça de gerenciar máquinas físicas.\n\n---\n\nLEO: Entre governos limitando o acesso digital dos jovens e a infraestrutura se adaptando à nuvem, a terça-feira mostrou que a tecnologia não tem mais espaço para amadorismo.\n\nCLARA: E quando a engenharia acerta o passo, o resultado é simplesmente impecável. Até amanhã.",
+   "manchete": "",
+   "audio_ok": true,
+   "apresentadores": [
+    "Clara",
     "Leo"
    ]
   }
