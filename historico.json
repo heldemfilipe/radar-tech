@@ -1,619 +1,6 @@
 {
  "episodios": [
   {
-   "data": "2026-12-11",
-   "gerado_em": "2026-12-11T02:54:23-03:00",
-   "noticias": [
-    {
-     "titulo": "Galaxy Book 6 com 32 GB RAM recebe 29% OFF para o Natal no Mercado Livre",
-     "link": "https://tecnoblog.net/achados/galaxy-book-6-com-32-gb-ram-recebe-26-off-para-o-natal-no-mercado-livre/"
-    },
-    {
-     "titulo": "Star Wars: KOTOR Remake revive no TGA 2026 com elenco de peso e novidade no XBOX",
-     "link": "https://canaltech.com.br/games/star-wars-kotor-remake-revive-no-tga-2026-com-elenco-de-peso-e-novidade-no-xbox/"
-    },
-    {
-     "titulo": "Resumo the game awards 2026 veja todos os trailers e anuncios do oscar dos games",
-     "link": "https://www.estadao.com.br/tecmundo/voxel/resumo-the-game-awards-2026-veja-todos-os-trailers-e-anuncios-do-oscar-dos-games/"
-    },
-    {
-     "titulo": "The Game Awards 2026: GTA 6 é eleito Jogo do Ano; confira todos os vencedores",
-     "link": "https://olhardigital.com.br/2026/12/11/games-e-consoles/the-game-awards-2026-vencedores-gta-6-jogo-do-ano/"
-    },
-    {
-     "titulo": "GTA 6 ganha prêmio de Jogo do Ano no Game Awards 2026; veja lista completa",
-     "link": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/11/gta-6-ganha-premio-de-jogo-do-ano-no-game-awards-2026-veja-lista-completa.ghtm"
-    },
-    {
-     "titulo": "NetherRealm anuncia Injustuce 3; jogo chega em abril de 2027",
-     "link": "https://www.adrenaline.com.br/games/netherrealm-anuncia-injustuce-3-jogo-chega-em-abril-de-2027/"
-    },
-    {
-     "titulo": "Como declarar um agente de IA uma vez e rodar do laptop ao Kubernetes com AX",
-     "link": "https://imasters.com.br/inteligencia-artificial/como-declarar-um-agente-de-ia-uma-vez-e-rodar-do-laptop-ao-kubernetes-com-ax"
-    },
-    {
-     "titulo": "Veja todos os vencedores do The Game Awards 2026",
-     "link": "https://www.showmetech.com.br/veja-todos-os-vencedores-do-the-game-awards-2026/"
-    },
-    {
-     "titulo": "Senado aprova CIDE-Digital com alterações e texto volta à Câmara dos Deputados",
-     "link": "https://www.mobiletime.com.br/noticias/10/12/2026/cide-digital-senado/"
-    },
-    {
-     "titulo": "Nvidia’s stock gives back its Huang bump entirely",
-     "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
-    },
-    {
-     "titulo": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-     "link": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards"
-    },
-    {
-     "titulo": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-     "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/"
-    },
-    {
-     "titulo": "‘GTA VI’ Wins Game of the Year Because of Course It Does",
-     "link": "https://www.wired.com/story/gta-vi-nearly-sweeps-the-game-awards/"
-    },
-    {
-     "titulo": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
-     "link": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
-    },
-    {
-     "titulo": "The 13 Best Trailers of The Game Awards 2026: New Bioshock, Witcher 4, Injustice 3 and More",
-     "link": "https://www.cnet.com/tech/gaming/the-game-awards-2026-trailers/"
-    },
-    {
-     "titulo": "Google Workspace has ‘mini’ coworker agents now – with their own corporate identities",
-     "link": "https://www.zdnet.com/innovation/google-workspace-gemini-mini-agents-security/"
-    },
-    {
-     "titulo": "AI needs an architecture that keeps its options open",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ3hyYnhnWk1oOTFyZVBvRU0wY2ZwWUc5aVlBcW5JQ3F4LWNGR2EyTXNBcjY0a2JlMGIzc2IydHlxaHZtazZIOVlWVnBJNk1NT3UzTUQ2UnRTX1BrN2VQRTFJZ01xdU5BN0N0S0Fkbm5kXzBhRDNqWTN3VVktSHZqb05VTHZUVFJhdWVQUXJoVXREdmJ1Mnc?oc=5"
-    },
-    {
-     "titulo": "Changi Airport hack exposes passport data of 1.7 million passengers",
-     "link": "https://thenextweb.com/news/changi-airport-hack-passport-data-1-7-million-passengers"
-    },
-    {
-     "titulo": "The iPhone Duo might be back in stock, just in time for the holiday season",
-     "link": "https://mashable.com/tech/iphone-duo-back-in-stock-holiday-season"
-    },
-    {
-     "titulo": "\"We can't pretend that games are just toys any more\" – War Fantasy explores the diminishing line between military shooters and real-life war",
-     "link": "https://www.gamesindustry.biz/we-cant-pretend-that-games-are-just-toys-any-more-war-fantasy-explores-the-diminishing-line-between-military-shooters-and-real-life-war"
-    },
-    {
-     "titulo": "The ESA calls for a US video game tax credit",
-     "link": "https://www.gamedeveloper.com/business/the-esa-seeks-a-u-s-video-game-tax-credit"
-    },
-    {
-     "titulo": "Star Wars: Knights of the Old Republic Remake Capturas",
-     "link": "https://br.ign.com/star-wars-knights-of-the-old-republic-remake/158448/star-wars-knights-of-the-old-republic-remake-capturas"
-    },
-    {
-     "titulo": "itel unveils the A300x with a 6.6-inch display and a 5,000mAh battery",
-     "link": "https://www.gsmarena.com/itel_unveils_the_new_a300x_with_a_66inch_display_and_a_5000mah_battery-news-75860.php"
-    },
-    {
-     "titulo": "Novo instituto quer ampliar leitura digital com apoio das teles",
-     "link": "https://telesintese.com.br/novo-instituto-quer-ampliar-leitura-digital-com-apoio-das-teles/"
-    },
-    {
-     "titulo": "Is your son an open source AI hacker?",
-     "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html"
-    },
-    {
-     "titulo": "Câmara começa a analisar PEC do ajuste fiscal",
-     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-comeca-analisar-pec-do-ajuste-fiscal"
-    },
-    {
-     "titulo": "Câmara conclui votação de projeto do ajuste fiscal que taxa big techs; texto segue para sanção",
-     "link": "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
-    },
-    {
-     "titulo": "Davi participa da diplomação eleitoral de Lula e Alckmin no TSE",
-     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/davi-participa-da-diplomacao-eleitoral-de-lula-e-alckmin-no-tse"
-    },
-    {
-     "titulo": "Após mudanças no Senado, Câmara aprova taxação das big techs com receita de R$ 18 bilhões para o governo",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/11/apos-mudancas-no-senado-camara-aprova-texto-base-do-projeto-taxacao-das-big-techs-com-receita-de-r-18-bilhoes-para-o-governo.ghtml"
-    },
-    {
-     "titulo": "Câmara aprova PL do ajuste fiscal e mantém tributação de Fiagro",
-     "link": "https://www.poder360.com.br/poder-congresso/camara-aprova-pl-do-ajuste-fiscal-e-mantem-tributacao-de-fiagro/"
-    },
-    {
-     "titulo": "Manobra de André Mendonça garante diplomação de adversário de Alcolumbre no Amapá",
-     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/manobra-de-andre-mendonca-garante-diplomacao-de-adversario-de-alcolumbre-no-amapa.shtml"
-    },
-    {
-     "titulo": "Câmara reverte restrição a benefício para bancos no PL do ajuste fiscal; projeto vai a sanção",
-     "link": "https://www.jota.info/legislativo/camara-reverte-restricao-a-beneficio-para-bancos-no-pl-do-ajuste-fiscal-projeto-vai-a-sancao"
-    },
-    {
-     "titulo": "What's new with Cortex Framework: Build Gemini agents faster with ERP, CRM and edge data",
-     "link": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster/"
-    },
-    {
-     "titulo": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
-     "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/"
-    },
-    {
-     "titulo": "Honey, I shrunk the model - The New Stack",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pNm9OQXNKbllTRGRGdVd2LTVPYzhTbFYyd0pzSnB4ekVYYXVaRjFCYmY1eVpiVXhEUFE3ODc0SE0tMEZDRndMZ1ZTeEo1eHFxWkgwd3B0VERsbExzOVRJ?oc=5"
-    },
-    {
-     "titulo": "LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers",
-     "link": "https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
-    },
-    {
-     "titulo": "More than fake nodes: Who uses KWOK and how",
-     "link": "https://www.cncf.io/blog/2026/12/10/more-than-fake-nodes-who-uses-kwok-and-how/"
-    },
-    {
-     "titulo": "Issue statuses and repository boards preview improvements",
-     "link": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/"
-    },
-    {
-     "titulo": "Natal conectado: Echo Show 11 com 11″ e Alexa+ cai 34% e pode ser parcelado",
-     "link": "https://tecnoblog.net/achados/natal-conectado-echo-show-11-com-11-e-alexa-cai-34-e-pode-ser-parcelado/"
-    },
-    {
-     "titulo": "Resident Evil Veronica revela personagens e muito terror em novo trailer; confira",
-     "link": "https://canaltech.com.br/games/resident-evil-veronica-revela-elenco-e-muito-terror-em-novo-trailer-confira/"
-    },
-    {
-     "titulo": "The game awards 2026 confira a lista completa dos jogos vencedores",
-     "link": "https://www.estadao.com.br/tecmundo/voxel/the-game-awards-2026-confira-a-lista-completa-dos-jogos-vencedores/"
-    },
-    {
-     "titulo": "Câmara aprova taxação de big techs e projeto segue para sanção de Lula",
-     "link": "https://olhardigital.com.br/2026/12/11/pro/camara-aprova-taxacao-de-big-techs-e-projeto-segue-para-sancao-de-lula/"
-    },
-    {
-     "titulo": "GTA 6 é o grande vencedor do The Game Awards 2026 com sete prêmios",
-     "link": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/11/gta-vi-vence-premio-de-jogo-do-ano-no-the-game-awards-em-los-angeles.ghtm"
-    },
-    {
-     "titulo": "Star Wars: Knights of the Old Republic Remake é revelado e confirma informações de vazamento",
-     "link": "https://www.adrenaline.com.br/games/star-wars-knights-of-the-old-republic-remake-e-revelado-e-confirma-informacoes-de-vazamento/"
-    },
-    {
-     "titulo": "Preact 11 vira estável e define a rota de migração com preact/compat ampliado",
-     "link": "https://imasters.com.br/noticia/preact-11-vira-estavel-e-define-a-rota-de-migracao-com-preact-compat-ampliado"
-    },
-    {
-     "titulo": "Senado aprova projeto que cria a Cide-Digital. Entenda",
-     "link": "https://www.showmetech.com.br/o-que-e-cide-digital-big-techs/"
-    },
-    {
-     "titulo": "Vivo começa sua jornada em redes autônomas com ações corretivas",
-     "link": "https://www.mobiletime.com.br/noticias/10/12/2026/vivo-com-redes-autonomas/"
-    },
-    {
-     "titulo": "It shouldn’t be this easy to launch an online smear campaign",
-     "link": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/"
-    },
-    {
-     "titulo": "Fallout season 3 streams in the summer",
-     "link": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video"
-    },
-    {
-     "titulo": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-     "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
-    },
-    {
-     "titulo": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-     "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/"
-    },
-    {
-     "titulo": "Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China",
-     "link": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/"
-    },
-    {
-     "titulo": "After a Whole Year, Resident Evil Veronica Finally Gave Us a Release Window",
-     "link": "https://www.cnet.com/tech/gaming/resident-evil-veronica-release-window/"
-    },
-    {
-     "titulo": "I swapped my Sonos speakers for the HomePod Mini 2 – here’s what I missed (and didn’t)",
-     "link": "https://www.zdnet.com/home-and-office/sonos-speakers-vs-apple-homepod-mini-2/"
-    },
-    {
-     "titulo": "Experian Earns 15 Category Awards in Chartis’ 2027 Retail Banking Analytics50 and RiskTech100",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRkVrV3RRRG4zOHBUOWxOcWRBU05BNC1lRGp0SDBDUVMwczVic1R6WHExY0ZBbUdQd0lzUkdyZ3lwcHBRRVVmTEhvQUhpc2luaWZ6bnpCRlU5cWxlYVdvT2hfLWVWOTdla1NXaGVlcHd1VHFjZFRieGhLRHdZWnh1Ylo5T2w1MGszTWtrQVNLQUdKUG5zLV9LX2NBRkRVVWE4QzdkM1FiOEtGa2d5cUx0eFhkWm9TVVRPM0RmVzNOdFdhcWc?oc=5"
-    },
-    {
-     "titulo": "FLUX maker Black Forest Labs moves into factory robots with Mimic deal",
-     "link": "https://thenextweb.com/news/black-forest-labs-mimic-robotics-acquisition-nine-figure"
-    },
-    {
-     "titulo": "Apple just got a patent for an all-glass iPhone design",
-     "link": "https://mashable.com/tech/apple-patent-all-glass-iphone-design"
-    },
-    {
-     "titulo": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
-     "link": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people"
-    },
-    {
-     "titulo": "Tencent injects Ubisoft with a near-$500 million shot in the arm",
-     "link": "https://www.gamedeveloper.com/business/tencent-infuses-ubisoft-with-nearly-500-million"
-    },
-    {
-     "titulo": "Capcom anuncia Ace Attorney: Next Chapter no The Game Awards 2026",
-     "link": "https://br.ign.com/the-great-ace-attorney/158444/capcom-anuncia-ace-attorney-next-chapter-no-the-game-awards-2026"
-    },
-    {
-     "titulo": "Huawei FreeBuds 7 go global alongside new colors for FreeClip 2 and FreeClip 2S",
-     "link": "https://www.gsmarena.com/huawei_freebuds_7_go_global_alongside_new_colors_for_freeclip_2_and_freeclip_2s-news-75839.php"
-    },
-    {
-     "titulo": "TIM conectará 2 mil pontos de iluminação em Santos",
-     "link": "https://telesintese.com.br/tim-conectara-2-mil-pontos-de-iluminacao-em-santos/"
-    },
-    {
-     "titulo": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting",
-     "link": "https://seg6.space/underlay/"
-    },
-    {
-     "titulo": "Lula diz que enviará projeto para regular supersalários de servidores",
-     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-enviara-projeto-para-regular-supersalarios-de-servidores"
-    },
-    {
-     "titulo": "Câmara aprova em 1º turno o texto-base da PEC do ajuste fiscal",
-     "link": "https://www.camara.leg.br/noticias/1328507-camara-aprova-em-1o-turno-o-texto-base-da-pec-do-ajuste-fiscal"
-    },
-    {
-     "titulo": "Izalci exalta trabalho dos auditores independentes em sessão especial",
-     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/izalci-exalta-trabalha-dos-auditores-independentes-em-sessao-especial"
-    },
-    {
-     "titulo": "PEC do ajuste fiscal: Câmara dos Deputados aprova texto-base em primeiro turno: como votaram os deputados",
-     "link": "https://g1.globo.com/politica/votacoes-no-congresso/noticia/2026/12/10/pec-do-ajuste-fiscal-texto-que-limita-de-gastos-cortes-de-emendas-investimentos-e-mudancas-no-fundeb-e-aprovado-em-primeiro-turno-como-votaram-os-deputados.ghtml"
-    },
-    {
-     "titulo": "Saiba como cada deputado votou no texto-base da PEC do ajuste fiscal",
-     "link": "https://www.poder360.com.br/poder-congresso/saiba-como-cada-deputado-votou-no-texto-base-da-pec-do-ajuste-fiscal/"
-    },
-    {
-     "titulo": "Entenda como PEC do ajuste fiscal pode restabelecer doações de empresas a campanhas eleitorais",
-     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/entenda-como-pec-do-ajuste-fiscal-pode-restabelecer-doacoes-de-empresas-a-campanhas-eleitorais.shtml"
-    },
-    {
-     "titulo": "Fachin devolve caso Master para Mendonça, mas deixa caso de ministros na presidência",
-     "link": "https://www.jota.info/stf/do-supremo/fachin-devolve-caso-master-para-mendonca-mas-deixa-caso-de-ministros-na-presidencia"
-    },
-    {
-     "titulo": "Dataflow in 2026: Scaling AI inference, resilient streaming, and open lakehouse workloads",
-     "link": "https://cloud.google.com/blog/products/data-analytics/dataflow-in-2026-new-ai-streaming-compute-and-lakehouse-tools/"
-    },
-    {
-     "titulo": "Cloudflare now creates 500,000 Git repositories a day — and AI agents are driving the surge",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZY1NFZHQydDVOeVhXRGpLX19VNmdYQzd2d1g2OU8wcjBLaFZOZy1ITTAwaWFpbGpPbUJYOExrOU9DME05bGNhSXFydnVjTDRta2VtU3lBdUQ1MmFfMHVvVDhqQWk?oc=5"
-    },
-    {
-     "titulo": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses",
-     "link": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
-    },
-    {
-     "titulo": "Federated anchors: Simplifying Linkerd multicluster trust and certificate rotation",
-     "link": "https://www.cncf.io/blog/2026/12/10/federated-anchors-simplifying-linkerd-multicluster-trust-and-certificate-rotation/"
-    },
-    {
-     "titulo": "Programmatic tool calling in GitHub Copilot",
-     "link": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/"
-    },
-    {
-     "titulo": "Windows 11: confira as principais novidades da atualização de dezembro",
-     "link": "https://tecnoblog.net/noticias/windows-11-confira-as-principais-novidades-da-atualizacao-de-dezembro/"
-    },
-    {
-     "titulo": "Jogo do Ano 2026: GTA 6 vence o The Game Awards e leva 8 prêmios",
-     "link": "https://canaltech.com.br/games/gta-6-vence-jogo-do-ano-the-game-awards-2026/"
-    },
-    {
-     "titulo": "Goty gta 6 vence o premio de jogo do ano no the game awards 2026",
-     "link": "https://www.estadao.com.br/tecmundo/voxel/goty-gta-6-vence-o-premio-de-jogo-do-ano-no-the-game-awards-2026/"
-    },
-    {
-     "titulo": "Juiz dos EUA determina mudança na classificação etária do TikTok",
-     "link": "https://olhardigital.com.br/2026/12/10/internet-e-redes-sociais/juiz-dos-eua-determina-mudanca-na-classificacao-etaria-do-tiktok/"
-    },
-    {
-     "titulo": "Microsoft lança correção de emergência para falha alvo de ataques hackers",
-     "link": "https://www.uol.com.br/tilt/noticias/reuters/2026/12/10/microsoft-lanca-correcao-de-emergencia-para-falha-que-esta-sendo-alvo-de-ataques.htm"
-    },
-    {
-     "titulo": "GTA 6 é o Jogo do Ano (GOTY)! Confira os vencedores do The Game Awards 2026",
-     "link": "https://www.adrenaline.com.br/artigos/gta-6-e-o-jogo-do-ano-goty-confira-os-vencedores-do-the-game-awards-2026/"
-    },
-    {
-     "titulo": "Chrome agora aplica skills do Gemini automaticamente, sem comando do usuário",
-     "link": "https://imasters.com.br/noticia/chrome-agora-aplica-skills-do-gemini-automaticamente-sem-comando-do-usuario"
-    },
-    {
-     "titulo": "O Cavaleiro dos Sete Reinos ganha teaser e data de estreia da 2ª temporada",
-     "link": "https://www.showmetech.com.br/o-cavaleiro-dos-sete-reinos-2-temporada-teaser/"
-    },
-    {
-     "titulo": "Especialistas defendem leitura digital para ampliar acesso a livros no Brasil",
-     "link": "https://www.mobiletime.com.br/noticias/10/12/2026/livros-digitais-sao-mane/"
-    },
-    {
-     "titulo": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
-     "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/"
-    },
-    {
-     "titulo": "The next BioShock is a new shooter called Memento Mori",
-     "link": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake"
-    },
-    {
-     "titulo": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-     "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
-    },
-    {
-     "titulo": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-     "link": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/"
-    },
-    {
-     "titulo": "The Playdate crank is the absurd new way to scroll through your Bluesky and Mastodon feeds",
-     "link": "https://www.engadget.com/2342798/the-playdate-crank-is-the-absurd-new-way-to-scroll-through-your-bluesky-and-mastodon-feeds/"
-    },
-    {
-     "titulo": "Lady Gaga Joins Witcher 4, Shocks The Game Awards Audience",
-     "link": "https://www.cnet.com/tech/witcher-4-2028-lady-gaga/"
-    },
-    {
-     "titulo": "Google’s 2026 Year in Search is here – A certain video game topped the charts",
-     "link": "https://www.zdnet.com/business/google-2026-year-in-search-news/"
-    },
-    {
-     "titulo": "Helm.ai Launches Open Box, Offering Its Perception, AI Policy and Simulation Software to Robotics, Industrial and Automotive Teams",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLXF0Ui1LZkIxS2trQ0djWV9vNVJlaWxib2JFMU1GdzNlVXc2U1FsOTdhdnVhbEJKVXJFUVFpeVBObDBEVWJXVF9WaXZ1VDNtSFF6NG9rWXd4RW5oWk51aElxV2pkN1BEU2ZGcHBTMVlLMmd2Tk1nbW5OQmNaNV9pbTRMZmtvaHo5Ym0tS3I0Wnltc1RjOHl3aUpSLWhEbS1kaUJtX1drUDY3Vk1LbFRqWGp0Q1N4YlRoTlVLSWhpVXVXU3VmQ1B1VW5MQU96WkJ6c3hJVkpySFRpc0wxYzFHdUJxX0ppLXYtSGRkOU9IT0g?oc=5"
-    },
-    {
-     "titulo": "ERGO and DKV sites still down days after Munich Re cyberattacks",
-     "link": "https://thenextweb.com/news/munich-re-cyberattack-ergo-dkv-systems-offline"
-    },
-    {
-     "titulo": "Time names Anthropic CEO Dario Amodei its 2026 Person of the Year. Why?",
-     "link": "https://mashable.com/tech/dario-amodei-time-person-of-the-year-2026"
-    },
-    {
-     "titulo": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch",
-     "link": "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch"
-    },
-    {
-     "titulo": "Retorno de BioShock, Resident Evil: Veronica, Injustice 3, Lady Gaga em The Witcher 4, Judas e mais: os principais anúncios do The Game Awards 2026",
-     "link": "https://br.ign.com/resident-evil-veronica/158344/retorno-de-bioshock-resident-evil-veronica-injustice-3-lady-gaga-em-the-witcher-4-judas-e-mais-os-pr"
-    },
-    {
-     "titulo": "Meta's Muse AI agent will soon be able to send WhatsApp messages for you",
-     "link": "https://www.gsmarena.com/metas_muse_ai_agent_will_soon_be_able_to_send_whatsapp_messages_for_you-news-75852.php"
-    },
-    {
-     "titulo": "Vivo automatiza expansão de endereços IP na banda larga",
-     "link": "https://telesintese.com.br/vivo-automatiza-expansao-de-enderecos-ip-na-banda-larga/"
-    },
-    {
-     "titulo": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
-     "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241"
-    },
-    {
-     "titulo": "Lula e Alckmin são diplomados para novo mandato presidencial",
-     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-alckmin-sao-diplomados-para-novo-mandato-presidencial"
-    },
-    {
-     "titulo": "PEC do ajuste fiscal: Motta anuncia acordo para retirar limite a repasses aos estados",
-     "link": "https://www.camara.leg.br/noticias/1328515-pec-do-ajuste-fiscal-motta-anuncia-acordo-para-retirar-limite-a-repasses-aos-estados"
-    },
-    {
-     "titulo": "Marco legal das finanças abertas avança no Senado",
-     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/marco-legal-das-financas-abertas-avanca-no-senado"
-    },
-    {
-     "titulo": "Ajuste fiscal: Câmara dos Deputados aprova texto-base da PEC do corte de gastos em primeiro turno",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/10/ajuste-fiscal-camara-dos-deputados-aprova-pec-do-corte-de-gastos.ghtml"
-    },
-    {
-     "titulo": "Com votos contrários de governistas, Centrão salva PEC fiscal de Lula",
-     "link": "https://www.poder360.com.br/poder-congresso/com-votos-contrarios-de-governistas-centrao-salva-pec-fiscal-de-lula/"
-    },
-    {
-     "titulo": "Ala do governo Lula critica condução de Camilo na PEC do ajuste fiscal e liga alerta sobre Casa Civil",
-     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/ala-do-governo-lula-critica-conducao-de-camilo-na-pec-do-ajuste-fiscal-e-liga-alerta-sobre-casa-civil.shtml"
-    },
-    {
-     "titulo": "Lula é diplomado presidente pela 4ª e última vez, promete reformas e chama eleição de 2026 de apoteótica",
-     "link": "https://www.jota.info/eleicoes/eleicoes-2026/lula-e-diplomado-presidente-pela-4a-e-ultima-vez-promete-reformas-e-chama-eleicao-de-2026-de-apoteotica"
-    },
-    {
-     "titulo": "Build and query Looker from Antigravity",
-     "link": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/"
-    },
-    {
-     "titulo": "Why Fivetran thinks your AI agents need a dictionary",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKRl9oVlR1TUNUODJLYWpiSWU1RjNmVVFOOWMweW5QMThXdnkzbWxGN2NBZ25BVjIxcDdJRXVFVlhGQnR3eEZMY0xGTFhkcklfM0J0dk9mNy1kVGp6ZU5KLU9DMFZCRGg3SExF?oc=5"
-    },
-    {
-     "titulo": "Preact 11 Reaches Stable with Finalised Migration Path and Expanded preact/compat Surface",
-     "link": "https://www.infoq.com/news/2026/12/preact-11-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
-    },
-    {
-     "titulo": "Issue artifacts are now generally available",
-     "link": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/"
-    },
-    {
-     "titulo": "YouTube agora tem uma seção para livros",
-     "link": "https://tecnoblog.net/noticias/youtube-agora-tem-uma-secao-para-livros/"
-    },
-    {
-     "titulo": "Injustice 3 trará Super-Choque, Constantine e Mutano em 2027",
-     "link": "https://canaltech.com.br/games/injustice-3-trara-super-choque-constantine-e-mutano-em-2027/"
-    },
-    {
-     "titulo": "Gta 6 leva oito premios e zelda somente um no tga 2026 confira os maiores vencedores do evento",
-     "link": "https://www.estadao.com.br/tecmundo/voxel/gta-6-leva-oito-premios-e-zelda-somente-um-no-tga-2026-confira-os-maiores-vencedores-do-evento/"
-    },
-    {
-     "titulo": "Seu Direito Digital: taxa sobre big techs pode encarecer serviços digitais no Brasil?",
-     "link": "https://olhardigital.com.br/2026/12/10/colunistas/seu-direito-digital-taxa-sobre-big-techs-pode-encarecer-servicos-digitais-no-brasil/"
-    },
-    {
-     "titulo": "Registros mostram relações comerciais entre Megaspeed e chinês indiciado",
-     "link": "https://www.uol.com.br/tilt/noticias/reuters/2026/12/10/megaspeed-se-distanciou-de-executivo-chines-indiciado-mas-registros-mostram-relacoes-comerciais.htm"
-    },
-    {
-     "titulo": "Resident Evil Veronica ganha novo trailer e janela de lançamento no The Game Awards 2026",
-     "link": "https://www.adrenaline.com.br/games/resident-evil-veronica-ganha-novo-trailer-e-janela-de-lancamento-no-the-game-awards-2026/"
-    },
-    {
-     "titulo": "PostgresAI lança ferramenta que prevê limites rígidos e quedas de performance do PostgreSQL antes da produção sentir o impacto",
-     "link": "https://imasters.com.br/banco-de-dados/postgresai-lanca-ferramenta-que-preve-limites-rigidos-e-quedas-de-performance-do"
-    },
-    {
-     "titulo": "Veja as 40 perguntas mais buscadas no Google em 2026",
-     "link": "https://www.showmetech.com.br/perguntas-buscas-do-ano-google-2026/"
-    },
-    {
-     "titulo": "Meta amplia recursos do Muse para PMEs",
-     "link": "https://www.mobiletime.com.br/noticias/10/12/2026/meta-disponibiliza-muse/"
-    },
-    {
-     "titulo": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
-     "link": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
-    },
-    {
-     "titulo": "The Game Awards 2026: All the biggest news and trailers",
-     "link": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements"
-    },
-    {
-     "titulo": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
-     "link": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/"
-    },
-    {
-     "titulo": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-     "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
-    },
-    {
-     "titulo": "Android's Quick Share can automatically back up photos to Windows PCs",
-     "link": "https://www.engadget.com/2342106/android-quick-share-auto-backup-photos-windows/"
-    },
-    {
-     "titulo": "This Automatic VPN Tool Hops Between Global Servers to Boost Privacy",
-     "link": "https://www.cnet.com/tech/services-and-software/norton-content-anywhere-vpn-tool/"
-    },
-    {
-     "titulo": "How to get free AI support from OpenAI for your small business – in 18 US states",
-     "link": "https://www.zdnet.com/innovation/openai-openworks-free-ai-support-for-small-business/"
-    },
-    {
-     "titulo": "CIBC Innovation Banking Provides Growth Capital Financing for CurbWaste",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNW9mRnAxZ1dmRkxtNkNQeTdWQVJtZGZueEdNbFVkREtRS0dESER6NFZFd1RmVDVTT0VPYzJTcGZuOUJIN3RHVjdRLUE3TW16UTA5MDZkYi10eFhRNnpTTFM1NGh1Q0o3QnQ0b1hfMHNmUkxKalhLTFVFYUZkYXhsRFRTVU53UHdid2cwcnFzTkpyMTVWbkpSeGpRMzlpa3JmbjBydV9NRQ?oc=5"
-    },
-    {
-     "titulo": "ChatGPT will pause accounts for 24 hours when users fixate on violence",
-     "link": "https://thenextweb.com/news/chatgpt-violence-safeguards-24-hour-account-pause-moonshot"
-    },
-    {
-     "titulo": "YouTube now supports 3D video uploads for Apple users",
-     "link": "https://mashable.com/tech/youtube-support-3d-videos-iphone-apple-vision-pro-headsets"
-    },
-    {
-     "titulo": "Report: Saudi Arabia's PIF nearing deal to merge EA and Savvy Games",
-     "link": "https://www.gamesindustry.biz/report-saudi-arabias-pif-nearing-deal-to-merge-electronic-arts-and-savvy-games-group"
-    },
-    {
-     "titulo": "Dead Rising: Wreckoning - Trailer Oficial | The Game Awards 2026",
-     "link": "https://br.ign.com/dead-rising-wreckoning/158449/dead-rising-wreckoning-trailer-oficial-the-game-awards-2026"
-    },
-    {
-     "titulo": "Will the Galaxy S27 bring back 128GB storage? Ice Universe says no",
-     "link": "https://www.gsmarena.com/galaxy_s27_may_bring_back_a_128gb_storage_option-news-75846.php"
-    },
-    {
-     "titulo": "Senado aprova CIDE-Digital por 47 votos a 25",
-     "link": "https://telesintese.com.br/senado-aprova-cide-digital-por-47-votos-a-25/"
-    },
-    {
-     "titulo": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-     "link": "https://twitter.com/echinaceous/status/2130878499208724658"
-    },
-    {
-     "titulo": "Senado muda PL que taxa plataformas digitais e texto voltará à Câmara",
-     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-muda-pl-que-taxa-plataformas-digitais-e-texto-voltara-camara"
-    },
-    {
-     "titulo": "Deputados analisam PEC do ajuste fiscal vinda do Senado; acompanhe",
-     "link": "https://www.camara.leg.br/noticias/1328416-deputados-analisam-pec-do-ajuste-fiscal-vinda-do-senado-acompanhe"
-    },
-    {
-     "titulo": "Áudio: Reportagem da Rádio Senado sobre enfermeiras na 2ª Guerra é premiada",
-     "link": "https://www12.senado.leg.br/noticias/audios/2026/12/reportagem-da-radio-senado-sobre-enfermeiras-na-2a-guerra-e-premiada"
-    },
-    {
-     "titulo": "Centrão articula a liberação de financiamento de campanha por empresas sem limites",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/10/centrao-faz-manobra-e-libera-financiamento-de-campanha-por-empresas-sem-limites.ghtml"
-    },
-    {
-     "titulo": "Moraes vê omissão culposa do mercado financeiro na lavagem de dinheiro",
-     "link": "https://www.poder360.com.br/poder-justica/moraes-ve-omissao-culposa-do-mercado-financeiro-na-lavagem-de-dinheiro/"
-    },
-    {
-     "titulo": "Marina deve apresentar projeto de marco para combate à emergência climática",
-     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/marina-deve-apresentar-projeto-de-marco-para-combate-a-emergencia-climatica.shtml"
-    },
-    {
-     "titulo": "Presidente do STF faz ressalvas ao governo Lula sobre corte linear de 30% no Judiciário",
-     "link": "https://www.jota.info/stf/do-supremo/presidente-do-stf-faz-ressalvas-ao-governo-lula-sobre-corte-linear-de-30-no-judiciario"
-    },
-    {
-     "titulo": "Securing the agentic era against complex threats",
-     "link": "https://cloud.google.com/blog/topics/public-sector/securing-the-agentic-era-against-complex-threats/"
-    },
-    {
-     "titulo": "The 4 a.m. lesson from TensorWave’s climb past 10,000 GPUs",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wNkhXWHh1V1o1dVpnYmFqSElJeDZXbk54YnpHNE9qZWh1OVlMcDYtVEpYOUJrYWVIMmtEVFJaRlplbXdBQjIwQ1VzRTFFdmxoa2lkTk9aRkZ4RWt5RWQ1U0J1Vy1mZk9kc1ZmUg?oc=5"
-    },
-    {
-     "titulo": "How Software Developers Can Invest in Fundamentals to Grow and Remain Effective",
-     "link": "https://www.infoq.com/news/2026/12/software-developers-fundamentals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
-    },
-    {
-     "titulo": "View and remove organization access to your npm packages",
-     "link": "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/"
-    },
-    {
-     "titulo": "Tela grande e acessível: TV LG QNED 75″ tem desconto de quase R$ 3 mil em até 12x",
-     "link": "https://tecnoblog.net/achados/tela-grande-e-acessivel-tv-lg-qned-75-tem-desconto-de-quase-r-3-mil-em-ate-12x/"
-    },
-    {
-     "titulo": "Sequência de It Takes Two é revelada com tela dividida e recurso amado pelos fãs",
-     "link": "https://canaltech.com.br/games/sequencia-de-it-takes-two-e-revelada-com-tela-dividida-e-recurso-amado-pelos-fas/"
-    },
-    {
-     "titulo": "The witcher 4 ganha trailer epico com ciri e cantora lady gaga confira o video",
-     "link": "https://www.estadao.com.br/tecmundo/voxel/the-witcher-4-ganha-trailer-epico-com-ciri-e-cantora-lady-gaga-confira-o-video/"
-    },
-    {
-     "titulo": "Rovers da NASA batem recordes em Marte e encontram novas pistas sobre o passado do planeta",
-     "link": "https://olhardigital.com.br/2026/12/10/ciencia-e-espaco/rovers-da-nasa-batem-recordes-em-marte-e-encontram-novas-pistas-sobre-o-passado-do-planeta/"
-    },
-    {
-     "titulo": "Kodak resgata microfilmes como alternativa contra ataques de hackers",
-     "link": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/10/kodak-resgata-microfilmes-como-alternativa-contra-ataques-de-hackers.ghtm"
-    }
-   ],
-   "roteiro": "CLARA: A sexta-feira chegou com aquela sensação de quem passou a noite acordada esperando um resultado inevitável. tá no ar a edição de hoje do seu podcast diário de tecnologia, sexta-feira, 11 de dezembro de 2026. Eu sou a Clara, pronta pra desatar os nós de um dia que não deu trégua pra ninguém.\n\nANA: E eu sou a Ana. Chegando com calma e fôlego pra dissecar os detalhes, porque quando o óbvio acontece com pompa de espetáculo, é aí que a gente precisa prestar atenção no que ficou na sombra.\n\nCLARA: E põe espetáculo nisso. A madrugada inteira foi dominada pela consagração que todo mundo já cantava em verso e prosa em Los Angeles.\n\n---\n\nCLARA: Grand Theft Auto 6 confirmou o favoritismo absoluto e levou o troféu de Jogo do Ano no The Game Awards 2026. Ao todo foram oito estatuetas na conta da Rockstar Games, incluindo melhor direção, narrativa e trilha sonora, perdendo apenas a direção de arte pro remake de Zelda.\n\nANA: Foi um rolo compressor previsto. Só que a vitória consagra também um modelo de desenvolvimento que beira o insustentável pro resto do mercado. Treze anos de espera, centenas de milhões de dólares e um peso cultural que nenhuma outra produtora consegue bancar sem quebrar no meio do caminho. Na quarta-feira a gente comentou que o modo online só vem na metade de 2027 pra segurar a infraestrutura; agora a campanha individual vira a régua que vai sufocar os estúdios médios.\n\nCLARA: O público adora um gigante dominando o palco, mas esquece que o resto da indústria passa aperto pra concorrer com esse nível de orçamento. Os relatórios mostram mais de trezentos e cinquenta mil donos de PlayStation 4 migrando pro console novo em duas semanas só por causa desse lançamento.\n\nANA: Quem manda no hardware dita o ritmo dos lançamentos. A consagração de ontem consolida o videogame como o negócio mais rentável do entretenimento global, mas deixa claro que o topo da pirâmide virou um clube exclusivo pra pouquíssimos jogadores.\n\n---\n\nCLARA: Saindo dos palcos de Los Angeles e pousando nos bastidores da computação em nuvem, o Google resolveu arrumar a casa pra quem coloca inteligência artificial pra trabalhar de verdade.\n\nANA: A empresa publicou um modelo de código aberto chamado AX, o Agent Executor, que resolve uma das maiores dores de cabeça de DevOps no momento. Até agora, criar um agente autônomo no seu notebook e depois tentar jogar esse mesmo código num cluster Kubernetes no Google Cloud exigia refazer cinco configurações manuais de uma vez só: regras de rede, memória, arquivos visíveis, chaves de API e o próprio ambiente isolado.\n\nCLARA: É aquela clássica história de funcionar perfeitamente na sua máquina e desandar por completo assim que chega na produção.\n\nANA: O AX padroniza tudo isso usando apenas três arquivos descritivos: o workspace, o gateway de rede e a tarefa em si. O detalhe mais refinado é a segurança: a chave de API nunca entra no ambiente onde o agente roda código. O sistema usa um proxy de saída que injeta a credencial do lado de fora, no momento exato em que a requisição autorizada vai bater no provedor. Você escreve o manifesto localmente e ele sobe pro cluster sem surpresas desagradáveis.\n\n---\n\nCLARA: E voltando rapidinho ao tapete vermelho do The Game Awards, a noite não viveu só dos troféus da Rockstar, teve muito anúncio guardado a sete chaves dando as caras.\n\nANA: O maior deles foi a confirmação de que o remake de Star Wars: Knights of the Old Republic saiu do limbo. O projeto, que tava travado há anos depois de trocar de estúdio, ganhou um trailer robusto e confirmou presença também nas plataformas da Microsoft. A NetherRealm também quebrou o silêncio e revelou Injustice 3 com previsão de chegada pra abril de 2027, trazendo personagens como Constantine e Mutano pro elenco principal.\n\nCLARA: O evento virou uma vitrine gigantesca pra segurar a ansiedade dos jogadores pelos próximos dois anos. É anúncio atrás de anúncio pra garantir que ninguém tire os olhos dos consoles, mesmo com os prazos escorregando cada vez mais pra frente.\n\n---\n\nCLARA: No universo dos celulares, a integração entre sistemas operacionais deu mais um passo prático longe das nuvens comerciais.\n\nANA: O protocolo Quick Share do Android ganhou uma função de backup automático e direto de fotos em computadores com Windows. Ontem eu falava sobre o Nothing Phone quebrando barreiras com o AirDrop da Apple, e agora o ecossistema do Google aperta os laços com os computadores convencionais sem depender de cabo USB ou de plano pago no Google Fotos.\n\nCLARA: É uma conveniência silenciosa. Você chega em casa, o celular conecta no mesmo Wi-Fi da máquina e sincroniza a galeria em segundo plano, sem te cobrar mensalidade por cada gigabyte extra.\n\nANA: Esse movimento descentralizado tira um pouco do poder que os grandes serviços de armazenamento em nuvem vinham acumulando sobre as memórias das pessoas. Menos dependência de assinatura remota, mais autonomia física no seu próprio disco rígido.\n\n---\n\nCLARA: Em Brasília, a reta final do ano legislativo colocou um ponto final na novela da contribuição sobre as plataformas digitais.\n\nANA: A Câmara dos Deputados concluiu a votação do projeto do ajuste fiscal que cria a Cide-Digital, aquela taxa de cinco por cento sobre o faturamento de gigantes da tecnologia no país. O texto tinha voltado do Senado após algumas alterações no texto, mas os deputados derrubaram a brecha que permitia ao governo reduzir o tributo pra serviços considerados essenciais. O projeto agora segue direto pra sanção presidencial, com expectativa de arrecadar dezoito bilhões de reais em 2027.\n\nCLARA: Ontem a gente explicou o vaivém dessa proposta e a trava de quórum na madrugada. No final das contas, o texto passou em votação simbólica na Câmara, enquanto a Proposta de Emenda à Constituição que impõe o corte de gastos gerais avançou em primeiro turno.\n\nANA: A oposição criticou o aperto tributário sobre serviços de tecnologia e a volta de regras rígidas de custeio, enquanto o governo defendeu que a medida equilibra o orçamento e exige contrapartida justa das multinacionais. Com o texto indo pra sanção, a discussão agora se transfere pro impacto real que essa alíquota pode trazer pras tarifas finais dos serviços de internet.\n\n---\n\nCLARA: Vamos acelerar um pouco o ritmo pra acomodar algumas reviravoltas que pipocaram nas últimas horas.\n\nANA: A Microsoft soltou uma atualização emergencial de segurança fora do calendário habitual pra corrigir uma vulnerabilidade crítica no servidor de aplicações web do Windows. A brecha tava sendo explorada ativamente por grupos maliciosos pra executar códigos remotos sem qualquer autenticação prévia.\n\nCLARA: Em Cingapura, a administração do aeroporto de Changi confirmou que uma invasão aos seus sistemas de apoio em nuvem vazou dados de passaporte e detalhes de voo de quase dois milhões de passageiros, embora os sistemas de controle aéreo tenham ficado intactos.\n\nANA: E no campo da inteligência artificial aplicada à robótica, a alemã Black Forest Labs, famosa pelos modelos de imagem FLUX, comprou a startup suíça Mimic por um valor na casa das centenas de milhões pra começar a desenvolver sistemas visuais pra robôs industriais de fábrica.\n\n---\n\nCLARA: Ana, você mencionou lá atrás que o novo framework do Google funciona como um control plane pra orquestrar os agentes em nuvem. Essa expressão sempre soa um pouco etérea pra quem tá de fora. Dá uma imagem real do que isso quer dizer.\n\nANA: Imagina uma grande estação de trem daquelas bem movimentadas. Você tem os trilhos de ferro, a energia elétrica e os vagões pesados correndo de um lado pro outro levando gente e carga. Mas bem no alto, numa sala silenciosa com paredes de vidro, fica o painel de desvios, os semáforos e a equipe que decide em qual plataforma cada composição encosta e qual via precisa ficar livre.\n\nCLARA: Tem a força bruta nos trilhos e a inteligência fria decidindo a rota lá de cima.\n\nANA: Essa sala de comando é o plano de controle, ou control plane. Enquanto o plano de dados é o trilho que carrega os pacotes e gasta processamento bruto, o control plane é a camada lógica que vigia as regras, diz quem sobe, quem desce e pra onde cada tarefa precisa ir sem que dois processos batam de frente.\n\n---\n\nCLARA: Do troféu mais cobiçado da temporada de games até as salas de comando que mantêm os algoritmos nos trilhos certos, a nossa sexta-feira mostrou que nada funciona sem uma estratégia bem desenhada por trás.\n\nANA: A sorte só brilha de verdade quando a engenharia já cuidou de todos os outros detalhes. Um ótimo fim de semana pra todo mundo.",
-   "manchete": "GTA 6 conquista Jogo do Ano e sete estatuetas no The Game Awards 2026",
-   "audio_ok": true,
-   "apresentadores": [
-    "Ana",
-    "Clara"
-   ]
-  },
-  {
    "data": "2026-12-12",
    "gerado_em": "2026-12-12T02:54:16-03:00",
    "noticias": [
@@ -4346,6 +3733,619 @@
    ],
    "roteiro": "LEO: Sexta-feira com cheiro de recesso no ar, mas os servidores continuam girando sem descanso. tá no ar a edição de hoje do seu podcast diário de tecnologia, sexta-feira, 18 de dezembro de 2026. Aqui é o Leo, pronto pra destrinchar o que realmente move o ponteiro do nosso ecossistema.\n\nANA: E eu sou a Ana. Chegando com aquela calma deliciosa de quem prefere olhar de perto o que a pressa dos outros costuma esconder. Se você achava que inteligência artificial servia só pra gerar imagem bonita ou resumir texto preguiçoso, o anúncio mais importante da ciência mundial veio sacudir essa certeza.\n\n---\n\nANA: A revista Science elegeu o uso de modelos de aprendizado profundo na matemática teórica como o grande avanço científico do ano. Pesquisadores de ponta passaram décadas empacados em conjecturas que pareciam intransponíveis, até que arquiteturas neurais começaram a enxergar padrões em espaços multidimensionais que a mente humana simplesmente não consegue mapear.\n\nLEO: O que me pega nessa história é que matemática pura não aceita alucinação. Em redação de texto, se o robô inventa uma mentirinha poética, passa batido. Na demonstração de um teorema, uma vírgula fora de lugar invalida a prova inteira. Ver ferramentas algorítmicas encontrando atalhos elegantes em áreas como combinatória e teoria dos nós prova que cruzamos uma fronteira bem mais profunda do que muita gente supunha.\n\nANA: O charme dessa virada está na mudança de papel. A máquina deixou de ser uma calculadora veloz pra virar uma bússola de intuição. Ela não escreve a demonstração final sozinha; ela aponta a direção improvável na floresta e diz pro matemático: olha por aqui, tem uma clareira escondida bem nessa curva.\n\nLEO: Isso me lembra um pesquisador da Universidade de Tsinghua que deu declarações nas últimas horas dizendo que aplicou essa mesma capacidade matemática pra encontrar brechas na álgebra por trás de algoritmos clássicos de criptografia. Quando a teoria avança tão rápido, a segurança dos nossos dados no banco digital corre atrás pra não virar pó.\n\nANA: Exatamente. Se a inteligência artificial aprende a enxergar as simetrias ocultas dos números primos com essa facilidade, toda a muralha criptográfica do século vinte precisa ser redesenhada antes do previsto. O prêmio da Science coroa um método que vai forçar a computação inteira a se reinventar pelo alicerce.\n\n---\n\nLEO: Falando em mexer no alicerce, o time de engenharia do Kubernetes colocou na praça a versão 1.38, trazendo uma novidade há muito aguardada nos bastidores dos clusters corporativos.\n\nANA: O núcleo de agendamento consciente de carga de trabalho finalmente alcançou o estágio beta. No centro dessa atualização estão a CompositePodGroup API e a consolidação do gang scheduling no kube-scheduler oficial.\n\nLEO: Pra quem passa o dia brigando com orquestração de contêineres pra rodar treino de modelos ou processamento em lote, isso muda o jogo. Antes, o orquestrador subia contêiner por contêiner; se faltasse recurso pro último nó, os outros ficavam ali parados, consumindo máquina cara e esperando o resto da turma chegar.\n\nANA: Era um desperdício doloroso de infraestrutura. Agora, ou o grupo sobe inteiro de forma coordenada, respeitando a topologia física da rede pra manter os nós colados uns nos outros, ou o agendador nem gasta tempo tentando. O sistema passa a entender a aplicação distribuída como um organismo único, não como uma colcha de retalhos isolados.\n\nLEO: E a AWS também resolveu dar uma colher de chá pra quem vive de manter infraestrutura como código, liberando apelidos de stacks no CloudFormation sem que você precise recriar os recursos do zero pra trocar um nome infeliz. Parece besteira, mas renomear recurso em produção sem derrubar banco ou pipeline de entrega contínua salva casamentos no ambiente de DevOps.\n\n---\n\nANA: Na quinta-feira a gente viu os recordes absurdos de faturamento do GTA 6 nos Estados Unidos. Hoje saíram as métricas da consultoria Open World sobre o tempo de tela dos jogadores, três semanas após o estrondo do lançamento.\n\nLEO: O abalo sísmico continua. O jogo da Rockstar ainda devora cinquenta e cinco por cento de todo o tempo útil de quem comprou o título, mesmo com o número total de horas jogadas caindo uns quarenta por cento após a febre inicial. Títulos competitivos consagrados como Call of Duty recuperaram só uma fração dos usuários que perderam.\n\nANA: A força gravitacional que esse universo exerce sobre a rotina das pessoas é assustadora. A pesquisa mostrou que a maioria dos jogadores que reduziu o ritmo em Vice City não voltou pros seus jogos habituais; eles voltaram pras suas vidas reais fora da tela. O espaço que sobra na atenção do público virou um deserto pra qualquer estúdio que tente disputar engajamento agora.\n\nLEO: E a Nintendo corre nos bastidores com a sua própria estratégia. Registros recentes de patentes mostram que a empresa tá desenvolvendo métodos baseados em aprendizado de máquina pra comprimir texturas e arquivos no Switch 2, entregando jogos gigantescos sem exigir cartuchos caríssimos ou obrigar o jogador a deletar tudo do armazenamento interno a cada lançamento.\n\n---\n\nANA: No terreno dos portáteis, a Xiaomi colocou nas prateleiras o Redmi Pad 3, buscando ocupar um espaço bem específico da mesa de estudos com uma célula de bateria generosa de dez mil miliamperes-hora.\n\nLEO: É bateria pra aguentar quase setenta dias em modo de espera, com tela de onze polegadas e noventa hertz. O que me chamou atenção foi o apelo escancarado pra educação assistida por software inteligente, oferecendo correção de exercícios e tutoria automatizada direto no painel, tentando transformar o aparelho num caderno vivo pras famílias.\n\nANA: A sutileza dessa manobra é amarrar a rotina escolar dos mais novos ao ecossistema da marca, enquanto a Motorola dá pistas do seu próximo movimento ousado. Fontes do mercado revelaram que o futuro dobrável de tela ampla, o Razr Flex 27, deve chegar no comecinho de janeiro embarcando uma versão otimizada do processador Snapdragon, acelerando o relógio interno pra não perder fôlego diante da concorrência que vem da Coreia.\n\n---\n\nANA: Olhando agora pro cenário de Brasília, a quinta-feira terminou com a aprovação em sessão conjunta do Congresso Nacional da Lei Orçamentária Anual para 2027, que projeta despesas totais na casa de sete trilhões e meio de reais.\n\nLEO: O texto final fixa o salário mínimo corrigido em mil setecentos e quarenta e três reais a partir do próximo ciclo orçamentário. O texto agora aguarda a análise e sanção do presidente da República, trazendo um superávit efetivo calculado após as deduções legais previstas na meta fiscal.\n\nANA: No mesmo pacote de deliberações, os parlamentares derrubaram os vetos presidenciais que incidiam sobre a Lei do Fundo de Universalização dos Serviços de Telecomunicações, o Fust. Com a derrubada, os recursos do fundo ficam blindados contra novos contingenciamentos e a modalidade do Fust Direto ganha prorrogação garantida até 2031, assegurando verba para conectividade em escolas públicas e unidades de saúde periféricas.\n\nLEO: E a votação do Marco Legal da Inteligência Artificial na Câmara dos Deputados acabou empurrada mais uma vez na agenda, com a liderança partidária transferindo o debate no plenário para a próxima segunda-feira, diante da forte pressão de entidades da indústria digital que pedem alterações no texto que trata da governança sobre os centros de processamento.\n\n---\n\nANA: Na rodada rápida, o Google começou a bloquear pesquisas sem login no desktop a partir da quarta página de resultados, alegando combate à raspagem automatizada de dados por robôs de terceiros.\n\nLEO: Já a OpenAI decidiu segurar os planos de lançamento do seu primeiro aparelho físico de som inteligente com o ChatGPT integrado, adiando a apresentação que aconteceria no início do ano para repensar os casos de uso no mercado corporativo.\n\nANA: Enquanto isso, a gigante de auditoria Deloitte confirmou formalmente que um ataque contra a infraestrutura de pagamentos nos Estados Unidos comprometeu dados sensíveis e bancários de quase quatrocentos mil indivíduos cadastrados nas folhas de salários dos seus clientes corporativos.\n\n---\n\nLEO: Você mencionou ali atrás o Kubernetes adotando o gang scheduling nessa versão nova. Pra quem ouve a gente no trânsito ou tomando café, esse termo parece gíria de filme de ação dos anos noventa.\n\nANA: Pensa numa reserva de mesa num restaurante bem concorrido numa noite de sexta-feira. Se você chega com um grupo de oito pessoas e o garçom decide acomodar duas numa ponta do salão, uma no balcão e deixar as outras cinco esperando do lado de fora na calçada, o jantar simplesmente não acontece. A conversa não flui, o pedido trava e o tempo de todo mundo é desperdiçado.\n\nLEO: Vira uma bagunça frustrante e ninguém come em paz.\n\nANA: Exatamente. O agendamento em bando funciona sob a regra do tudo ou nada: o sistema só reserva a mesa se houver espaço imediato pra turma inteira sentar junta. Se faltar cadeira pra um componente do cálculo distribuído, a reserva não é confirmada e a fila anda, impedindo que tarefas pesadas fiquem consumindo memória e energia pela metade enquanto aguardam recursos que talvez nem fiquem disponíveis a tempo.\n\n---\n\nLEO: É a garantia de que ninguém vai pagar a conta de um banquete que sequer foi servido na nuvem. Muito melhor sincronizar a equipe inteira na largada do que ficar vendo contêiner solitário passar fome esperando reforço, igual aos concorrentes que ainda tentam disputar espaço contra o furacão do GTA 6.\n\nANA: Saber a hora exata de entrar em cena com todas as forças reunidas é o que separa um ataque bem-sucedido de uma distração barata. Que o seu fim de semana comece com o sistema em ordem e os recursos perfeitamente alinhados onde realmente importa. Até a próxima conversa.",
    "manchete": "IA na matemática é eleita descoberta científica do ano pela Science",
+   "audio_ok": true,
+   "apresentadores": [
+    "Ana",
+    "Leo"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "gerado_em": "2026-12-19T12:03:28-03:00",
+   "noticias": [
+    {
+     "titulo": "Garmin Forerunner 70 tem 32% de desconto em até 10x na Amazon",
+     "link": "https://tecnoblog.net/achados/garmin-forerunner-70-tem-32-de-desconto-em-ate-10x-na-amazon/"
+    },
+    {
+     "titulo": "Windows gamer: O que realmente funciona na hora de otimizar o SO",
+     "link": "https://canaltech.com.br/games/windows-gamer-como-otimizar-sistema-operacional/"
+    },
+    {
+     "titulo": "Apps gratis no android 3 aplicativos e 15 pacotes de icones em oferta",
+     "link": "https://www.estadao.com.br/tecmundo/produto-e-review/apps-gratis-no-android-3-aplicativos-e-15-pacotes-de-icones-em-oferta/"
+    },
+    {
+     "titulo": "Motorola em destaque: veja uma seleção de smartphones com câmera de 50MP e IA em promoção",
+     "link": "https://olhardigital.com.br/2026/12/19/reviews/motorola-em-destaque-veja-uma-selecao-de-smartphones-com-camera-de-50mp-e-ia-em-promocao/"
+    },
+    {
+     "titulo": "Seu novo confessionário",
+     "link": "https://tilt.uol.com.br/colunas/luiz-henrique-matos/2026/12/19/seu-novo-confessionario.htm"
+    },
+    {
+     "titulo": "Estúdio de Like a Dragon não se importa se base de fãs feminina desaparecer",
+     "link": "https://www.adrenaline.com.br/games/estudio-de-like-a-dragon-nao-se-importa-se-base-de-fas-feminina-desaparecer/"
+    },
+    {
+     "titulo": "ByteDance lança Seedance 2.6 com edição e extensão de vídeo mais fortes",
+     "link": "https://imasters.com.br/tecnologia/bytedance-lanca-seedance-2-6-com-edicao-e-extensao-de-video-mais-fortes"
+    },
+    {
+     "titulo": "REVIEW: Galaxy Tab S12 Ultra é uma obra de engenharia com bateria pro dia todo",
+     "link": "https://www.showmetech.com.br/review-galaxy-tab-s12-ultra/"
+    },
+    {
+     "titulo": "Recesso de fim de ano",
+     "link": "https://www.mobiletime.com.br/noticias/19/12/2026/recesso-de-fim-de-ano-2026/"
+    },
+    {
+     "titulo": "Cybersecurity leaders are not alright",
+     "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
+    },
+    {
+     "titulo": "Of course AI can’t make GTA VI",
+     "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
+    },
+    {
+     "titulo": "Trump aims to cement lax methane rules for oil and gas",
+     "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
+    },
+    {
+     "titulo": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+     "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/"
+    },
+    {
+     "titulo": "The reason why your PlayStation 5 and Xbox don't have a DisplayPort",
+     "link": "https://www.engadget.com/2345212/reason-why-playstation-5-xbox-dont-have-displayport/"
+    },
+    {
+     "titulo": "The Commodore Callback 8020 Lets Me Use a Flip Phone Without Giving Up Much",
+     "link": "https://www.cnet.com/tech/mobile/commodore-callback-8020-hands-on/"
+    },
+    {
+     "titulo": "How I listen to free audiobooks (constantly) – in 4 easy steps",
+     "link": "https://www.zdnet.com/tech/how-to-listen-to-audiobooks-for-free/"
+    },
+    {
+     "titulo": "AI Agent Teams Event, Jan 20 in SF",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YZGdmckwwb2pjODJmeHdfWV8yNEYxa2dtZ0VIN1l3bHpGTmRycDVwU2hSb2hUeEFBc0VvMGVZRDBKeUVsaV9UWF9mNnRnT0dFQThvallRZnNua0FmR0RtVA?oc=5"
+    },
+    {
+     "titulo": "Commvault says post-quantum fixes can’t save traffic already intercepted",
+     "link": "https://thenextweb.com/news/commvault-post-quantum-backups-vidya-shankaran-interview"
+    },
+    {
+     "titulo": "Last-minute Kindle deals in Amazons Super Saturday sale: Save up to $120 on Colorsoft, Paperwhite, and more",
+     "link": "https://mashable.com/tech/best-last-minute-christmas-amazon-super-saturday-kindle-deals-2026"
+    },
+    {
+     "titulo": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
+     "link": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series"
+    },
+    {
+     "titulo": "007 First Light sequel announced in conjunction with Amazon MGM",
+     "link": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm"
+    },
+    {
+     "titulo": "Indústria dos games teme futuro pós-GTA 6: é provável que os próximos jogos de mundo aberto sejam insossos",
+     "link": "https://br.ign.com/grand-theft-auto-vi/158647/industria-dos-games-teme-futuro-pos-gta-6-e-provavel-que-os-proximos-jogos-de-mundo-aberto-sejam-ins"
+    },
+    {
+     "titulo": "Motorola Razr Flex 27's new live images give us our best look at it yet, US price surfaces",
+     "link": "https://www.gsmarena.com/motorola_razr_flex_27_live_images_usa_price-news-75991.php"
+    },
+    {
+     "titulo": "MCTI propõe carteira de R$ 138 bilhões para ciência, tecnologia e inovação até 2031",
+     "link": "https://telesintese.com.br/mcti-propoe-carteira-de-r-138-bilhoes-para-ciencia-tecnologia-e-inovacao-ate-2031/"
+    },
+    {
+     "titulo": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+     "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+    },
+    {
+     "titulo": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
+     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares"
+    },
+    {
+     "titulo": "Comissão aprova projeto que inclui diretrizes da Visão Zero no Código de Trânsito e reduz limites de velocidade",
+     "link": "https://www.camara.leg.br/noticias/1331636-comissao-aprova-projeto-que-inclui-diretrizes-da-visao-zero-no-codigo-de-transito-e-reduz-limites-de-velocidade"
+    },
+    {
+     "titulo": "Novo Enamed testa os limites da formação de médicos",
+     "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/novo-enamed-testa-os-limites-da-formacao-de-medicos"
+    },
+    {
+     "titulo": "PL da Misoginia parado na Câmara: impasse no governo, resistência de evangélicos e acordos descumpridos",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/19/pl-da-misoginia-parado-na-camara-impasse-no-governo-resistencia-de-evangelicos-e-acordos-descumpridos.ghtml"
+    },
+    {
+     "titulo": "Justiça libera projeto de terras-raras suspenso pelo TCE em Minas",
+     "link": "https://www.poder360.com.br/poder-justica/justica-libera-projeto-de-terras-raras-suspenso-pelo-tce-em-minas/"
+    },
+    {
+     "titulo": "Governo pede e CGU retira de relatório menções a ministro do Trabalho em parceria com ONG",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/governo-pede-e-cgu-retira-de-relatorio-mencoes-a-ministro-do-trabalho-em-parceria-com-ong.shtml"
+    },
+    {
+     "titulo": "Sete unidades federativas defendem inclusão do IBS e da CBS na base do ICMS em 2027",
+     "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/sete-unidades-federativas-defendem-inclusao-do-ibs-e-da-cbs-na-base-do-icms-em-2027"
+    },
+    {
+     "titulo": "Top Sessions from the Developer Tools Track at AWS re:Invent 2026",
+     "link": "https://aws.amazon.com/blogs/devops/top-sessions-from-the-developer-tools-track-at-aws-reinvent-2026/"
+    },
+    {
+     "titulo": "Reduce your AI spend and accelerate coding agent development with Spanner Graph",
+     "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner/"
+    },
+    {
+     "titulo": "Strengthening security through modernization",
+     "link": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/"
+    },
+    {
+     "titulo": "[Launched] Generally Available: Azure Databricks Private network gateway",
+     "link": "https://azure.microsoft.com/updates?id=583590"
+    },
+    {
+     "titulo": "Meta’s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96WFV3MG9kQ1RMTzd2cTFuQUk1bURvOTJzb2tGMHRtT01uLWdMYzQzYWhCMXU5ZEh6Z0NlSk9CN2tPcGRQbHRVZ1NCc2UyUEdIV3k3ODhfMnJJWTF5a2Izag?oc=5"
+    },
+    {
+     "titulo": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
+     "link": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    },
+    {
+     "titulo": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
+     "link": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/"
+    },
+    {
+     "titulo": "What we shipped on Docker Hub in 2026",
+     "link": "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/"
+    },
+    {
+     "titulo": "GitHub Apps now trust Actions workflows as credentials",
+     "link": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/"
+    },
+    {
+     "titulo": "Novo Echo Dot com Alexa sai R$ 300 mais barato em até 10x com cupom",
+     "link": "https://tecnoblog.net/achados/novo-echo-dot-com-alexa-sai-r-300-mais-barato-em-ate-10x-com-cupom/"
+    },
+    {
+     "titulo": "Como usar o Muse para as compras da Ceia de Natal e Ano Novo",
+     "link": "https://canaltech.com.br/apps/como-usar-o-muse-para-as-compras-da-ceia-de-natal-e-ano-novo/"
+    },
+    {
+     "titulo": "Hades ii e mais jogos para pc na steam com ate 95 off",
+     "link": "https://www.estadao.com.br/tecmundo/voxel/hades-ii-e-mais-jogos-para-pc-na-steam-com-ate-95-off/"
+    },
+    {
+     "titulo": "Economize agora: os melhores iPhones Apple em promoção na Amazon",
+     "link": "https://olhardigital.com.br/2026/12/19/reviews/economize-agora-os-melhores-iphones-apple-em-promocao-na-amazon-2/"
+    },
+    {
+     "titulo": "AGU processa Meta e TikTok por lucros com anúncios de bets pós-proibiçăo",
+     "link": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/19/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets-pos-proibicao.ghtm"
+    },
+    {
+     "titulo": "8BitDo prepara controle com layout de botões alternável",
+     "link": "https://www.adrenaline.com.br/perifericos/8bitdo-prepara-controle-com-layout-de-botoes-alternavel/"
+    },
+    {
+     "titulo": "CrUX testa métricas experimentais de Core Web Vitals para soft navigations em SPAs",
+     "link": "https://imasters.com.br/front-end/crux-testa-metricas-experimentais-de-core-web-vitals-para-soft-navigations"
+    },
+    {
+     "titulo": "Retrospectiva Tech 2026: veja produtos, tecnologias e acontecimentos do ano",
+     "link": "https://www.showmetech.com.br/retrospectiva-tech-2026/"
+    },
+    {
+     "titulo": "AGU entra com processo contra Meta e TikTok por lucrarem com bets ilegais",
+     "link": "https://www.mobiletime.com.br/noticias/19/12/2026/agu-meta-tiktok-bets/"
+    },
+    {
+     "titulo": "What Colossal didn’t say about its dire wolves",
+     "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/"
+    },
+    {
+     "titulo": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+     "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware"
+    },
+    {
+     "titulo": "Chemists turn carbon dioxide from the air into recyclable plastic",
+     "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
+    },
+    {
+     "titulo": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
+     "link": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/"
+    },
+    {
+     "titulo": "How to record your screen (with audio) on your iPad",
+     "link": "https://www.engadget.com/2345209/how-to-record-screen-with-audio-ipad/"
+    },
+    {
+     "titulo": "Getting Someone GTA 6 on PS5 for Christmas? Make Sure They Do This 1 Fix First",
+     "link": "https://www.cnet.com/tech/gaming/gta-6-ps5-essential-fix-before-playing/"
+    },
+    {
+     "titulo": "Storm-related power outages could cost your business – 6 ways to avoid damage",
+     "link": "https://www.zdnet.com/business/when-the-power-goes-out-your-business-phones-go-with-it/"
+    },
+    {
+     "titulo": "Testing gaps in new AI security models",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUVl4bjZiTXBBMUVJbFo3TmtrclMwQ1ZpeWtkVElyRURQSjY1R0lBbVFuWXVUN3EyMUhvNDVyVnBSalJXWXB1Ny1IekhoQjIzMnM4SHBLSGp5d25PeHFsSmItQ000ZzdUTjBJSHlOcmUtM0JRNURTUDlkcF9ITU0zZkZWRElnRnpHV1lQSHN3YVVtckRkaS1xQ3BZalFPQnFsYU5FQ2E5aTJicHowTk5lWnFyS3lkODhXbHE1VHBNSE45SkpLTzJnRmlIeGtMOXJOd0d3bzBMYmJJMnJHMk0zZGpmWHNxSlQtMFdTSEZHdmV6eFRfcElQWQ?oc=5"
+    },
+    {
+     "titulo": "Amazon will use Zipline’s drones for 30-minute deliveries from 2027",
+     "link": "https://thenextweb.com/news/amazon-zipline-drone-delivery-amazon-now-2027"
+    },
+    {
+     "titulo": "Amazon has dropped last-minute audio deals before Christmas: Save on Bose, Apple, and Sony",
+     "link": "https://mashable.com/tech/best-last-minute-christmas-amazon-super-saturday-audio-deals-2026"
+    },
+    {
+     "titulo": "Sony CEO says the company is not rushing its next-generation consoles",
+     "link": "https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation"
+    },
+    {
+     "titulo": "IGN Awards 2026: The Best Game of the Year",
+     "link": "https://br.ign.com/grand-theft-auto-vi/158352/ign-awards-2026-the-best-game-of-the-year"
+    },
+    {
+     "titulo": "Google introduces Gemini Helium, a faster and cheaper model for heavy workloads",
+     "link": "https://www.gsmarena.com/google_introduces_gemini_helium_a_faster_and_cheaper_model_for_heavy_workloads-news-75990.php"
+    },
+    {
+     "titulo": "Vivo lança hub de agentes de IA para pequenas e médias empresas",
+     "link": "https://telesintese.com.br/vivo-lanca-hub-de-agentes-de-ia-para-pequenas-e-medias-empresas/"
+    },
+    {
+     "titulo": "The Wastefulness of Tech",
+     "link": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/"
+    },
+    {
+     "titulo": "Futuro ministro da Segurança, Alckmin garante firmeza contra o crime",
+     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime"
+    },
+    {
+     "titulo": "Comissão de Constituição e Justiça aprova criação da Central do Jovem Trabalhador Inovador",
+     "link": "https://www.camara.leg.br/noticias/1331591-comissao-de-constituicao-e-justica-aprova-criacao-da-central-do-jovem-trabalhador-inovador"
+    },
+    {
+     "titulo": "Defesa do fortalecimento da indústria da informação no DF marca sessão especial",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/defesa-do-fortalecimento-da-industria-da-informacao-no-df-marca-sessao-especial"
+    },
+    {
+     "titulo": "'É quase um assalto', diz Lula sobre o valor de emendas parlamentares do Orçamento de 2027",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/18/essa-pode-ser-a-primeira-briga-nossa-no-primeiro-mandato-diz-lula-sobre-o-valor-de-emendas-parlamentares-do-orcamento-de-2027.ghtml"
+    },
+    {
+     "titulo": "Eduardo diz que Nikolas quer evitar confronto com Bolsonaro",
+     "link": "https://www.poder360.com.br/poder-congresso/eduardo-diz-que-nikolas-quer-evitar-confronto-com-bolsonaro/"
+    },
+    {
+     "titulo": "J&F e Amil assinam como primeiras patrocinadoras de shows da posse e pagam R$ 15 mi",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/jf-e-amil-assinam-como-primeiras-patrocinadoras-de-shows-da-posse-e-pagam-r-15-mi.shtml"
+    },
+    {
+     "titulo": "Carf mantém contribuição previdenciária por atuação de médicos em sociedade em conta de participação",
+     "link": "https://www.jota.info/tributos/carf-mantem-contribuicao-previdenciaria-por-atuacao-de-medicos-em-sociedade-em-conta-de-participacao"
+    },
+    {
+     "titulo": "How 10 cybersecurity startups are turning autonomous defense into a growth engine",
+     "link": "https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine/"
+    },
+    {
+     "titulo": "Gemini gets a lift - The New Stack",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMWG1qanBjeE5qNW1YeU8yTnNWNHUwNlJ6amVPcl9nT25SOUs5cW1RNlc5anBVM0hxaEoyNDI3dDJ4cnp3UV9IelVISWhYYS1UOFR0Q190SnViZ1FTeVN3?oc=5"
+    },
+    {
+     "titulo": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
+     "link": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    },
+    {
+     "titulo": "Gemini Helium in GitHub Copilot",
+     "link": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/"
+    },
+    {
+     "titulo": "Chega pro Natal: Galaxy Z Fold 8 atinge menor preço que já vimos",
+     "link": "https://tecnoblog.net/achados/chega-pro-natal-galaxy-z-fold-8-atinge-menor-preco-que-ja-vimos/"
+    },
+    {
+     "titulo": "O Senhor dos Anéis: A Sociedade do Anel volta ao top 10 de sucesso no streaming",
+     "link": "https://canaltech.com.br/entretenimento/o-senhor-dos-aneis-a-sociedade-do-anel-volta-ao-top-10-de-sucesso-no-streaming/"
+    },
+    {
+     "titulo": "Google vai compartilhar faixa etaria de brasileiros a partir de 2027",
+     "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/google-vai-compartilhar-faixa-etaria-de-brasileiros-a-partir-de-2027/"
+    },
+    {
+     "titulo": "Galaxy A07 e A17 em promoção: smartphones Samsung que valem cada centavo",
+     "link": "https://olhardigital.com.br/2026/12/19/reviews/galaxy-a07-e-a17-em-promocao-smartphones-samsung-que-valem-cada-centavo-4/"
+    },
+    {
+     "titulo": "Qual é o Brasil que se revela nas imagens promovidas pelas plataformas digitais?",
+     "link": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/19/qual-e-o-brasil-que-se-revela-nas-imagens-promovidas-pelas-plataformas-digitais.ghtm"
+    },
+    {
+     "titulo": "Lossless Scaling 3.3 com LSFG 4.0 promete mais qualidade de imagem e menos latência",
+     "link": "https://www.adrenaline.com.br/softwares/lossless-scaling-3-3-com-lsfg-4-0-promete-mais-qualidade-de-imagem-e-menos-latencia/"
+    },
+    {
+     "titulo": "Google encerra o core update de dezembro e já agenda o de janeiro",
+     "link": "https://imasters.com.br/seo/google-encerra-o-core-update-de-dezembro-e-ja-agenda-o-de-janeiro"
+    },
+    {
+     "titulo": "GeForce NOW vai ganhar HDR10+ em parceria com a Samsung",
+     "link": "https://www.showmetech.com.br/geforce-now-hdr10-plus-samsung/"
+    },
+    {
+     "titulo": "Câmara propõe mudanças profundas no Marco Legal da IA",
+     "link": "https://www.mobiletime.com.br/noticias/19/12/2026/marco-legal-da-ia-espec-2/"
+    },
+    {
+     "titulo": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+     "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+    },
+    {
+     "titulo": "Our favorite Installer things of 2026",
+     "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
+    },
+    {
+     "titulo": "PBS station learned “important lessons” after losing access to 50TB of data",
+     "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
+    },
+    {
+     "titulo": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
+     "link": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/"
+    },
+    {
+     "titulo": "Why does iOS 27 take up so much storage? (And how to clear space)",
+     "link": "https://www.engadget.com/2345205/why-ios-27-take-up-so-much-storage-how-clear-space/"
+    },
+    {
+     "titulo": "Apple’s iPhone Is Photography King, and Not Just Because of Its Cameras",
+     "link": "https://www.cnet.com/tech/apples-iphone-is-photography-king-for-more-reasons-than-its-cameras/"
+    },
+    {
+     "titulo": "Amazon just dropped last-minute holiday deals – and our favorite 8 will arrive before Christmas",
+     "link": "https://www.zdnet.com/tech/amazon-super-saturday-sale-holiday-deals/"
+    },
+    {
+     "titulo": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYl9SRVprNkJNNFBObDd3cnF4T3dMZHlJUENrNUlRQUNfZFV3Z0VrSk5teE81YmdMRVoyTUZSTWRJR054M3hFenVKb0ZKMDlhWlBqMk9qUHdLSExXQmJmQ0p4ZkZlb2pUM2NVQkxZS1k3RTZLd21id2lzaVJIdW1vZDk2UkxFd2lFNVl6OTB0VE9BZmc2MU1HeTRYOEp1RXBuMW9JRk5ZUllxUkY4cTRNUlVwSWF1OG5BUXNocXZwV0tkNl9NM1FSODk0NXVGZFBZOGp6V3E5c3VLNE5k?oc=5"
+    },
+    {
+     "titulo": "Microsoft moves its post-quantum encryption deadline forward to 2027",
+     "link": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking"
+    },
+    {
+     "titulo": "Last-minute Christmas deals on creator tools: Save on mics, drones, and cameras",
+     "link": "https://mashable.com/tech/best-last-minute-christmas-amazon-super-saturday-creator-tools-deals-2026"
+    },
+    {
+     "titulo": "'It's fine if they all leave:' RGG studio head dismisses growing female fanbase in livestream appearance",
+     "link": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance"
+    },
+    {
+     "titulo": "\"Tivemos que reduzir nossas ambições naquela época\": remake de BioShock estava com dificuldades, mas a tecnologia atual é perfeita",
+     "link": "https://br.ign.com/bioshock/158644/tivemos-que-reduzir-nossas-ambicoes-naquela-epoca-remake-de-bioshock-estava-com-dificuldades-mas-a-t"
+    },
+    {
+     "titulo": "Deal: you can get the Galaxy S26 with a £310 discount and £150 cashback",
+     "link": "https://www.gsmarena.com/deal_you_can_get_the_galaxy_s26_with_a_310_discount_and_150_cashback-news-75979.php"
+    },
+    {
+     "titulo": "Regulação da IA deve preservar atração de investimentos no Brasil",
+     "link": "https://telesintese.com.br/regulacao-da-ia-deve-preservar-atracao-de-investimentos-no-brasil/"
+    },
+    {
+     "titulo": "Pwning the Wii: Contentbomb",
+     "link": "https://layle.me/posts/contentbomb/"
+    },
+    {
+     "titulo": "Lula participa de Natal dos Catadores e Catadoras em São Paulo",
+     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-participa-de-natal-dos-catadores-e-catadoras-em-sao-paulo"
+    },
+    {
+     "titulo": "Comissão aprova inclusão da prevenção de problemas reprodutivos na Lei do Planejamento Familiar",
+     "link": "https://www.camara.leg.br/noticias/1331628-comissao-aprova-inclusao-da-prevencao-de-problemas-reprodutivos-na-lei-do-planejamento-familiar"
+    },
+    {
+     "titulo": "Áudio: Definidos integrantes da Comissão Representativa do Congresso Nacional",
+     "link": "https://www12.senado.leg.br/noticias/audios/2026/12/definidos-integrantes-da-comissao-representativa-do-congresso-nacional"
+    },
+    {
+     "titulo": "Ao lado de Lula, Guilherme Boulos e Erika Hilton oficializam filiação ao PT em evento em São Bernardo do Campo",
+     "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/18/ao-lado-de-lula-guilherme-boulos-e-erika-hilton-oficializam-filiacao-ao-pt-em-evento-em-sao-bernardo-do-campo.ghtml"
+    },
+    {
+     "titulo": "STF condena Tagliaferro, ex-assessor de Moraes, a 11 anos de prisão",
+     "link": "https://www.poder360.com.br/poder-justica/stf-condena-tagliaferro-ex-assessor-de-moraes-a-11-anos-de-prisao/"
+    },
+    {
+     "titulo": "Lula deve manter Messias na AGU e avalia advogados para Controladoria-Geral da União",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-deve-manter-messias-na-agu-e-avalia-advogados-para-controladoria-geral-da-uniao.shtml"
+    },
+    {
+     "titulo": "Novas fronteiras do petróleo: quando adotar a concessão ou a partilha?",
+     "link": "https://www.jota.info/opiniao-e-analise/artigos/novas-fronteiras-do-petroleo-quando-adotar-a-concessao-ou-a-partilha"
+    },
+    {
+     "titulo": "How our field engineers fixed production issues faster with real-time agent evaluation",
+     "link": "https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/"
+    },
+    {
+     "titulo": "Why JetBrains is betting on a future beyond the IDE",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkTnBRaUFGdS1LWFpHSFNQSkZzRzRRcVFxRUxHU0taMWR2cGFuYVZMRk16Q2JqX0laOEUxM1lGdmNIeUNaMlQ5cHYxQWNub2ZfRktIQWp0M3QycWRhQnZkWg?oc=5"
+    },
+    {
+     "titulo": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
+     "link": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    },
+    {
+     "titulo": "Melhor monitor de 27 polegadas curvo em 2026: 10 modelos para maior imersão",
+     "link": "https://tecnoblog.net/guias/monitor-27-polegadas-curvo/"
+    },
+    {
+     "titulo": "Vale a pena comprar webcam em 2027?",
+     "link": "https://canaltech.com.br/produtos/vale-a-pena-comprar-webcam-em-2027/"
+    },
+    {
+     "titulo": "Que fim levou o ashampoo programa usado para copiar e gravar cds",
+     "link": "https://www.estadao.com.br/tecmundo/produto-e-review/que-fim-levou-o-ashampoo-programa-usado-para-copiar-e-gravar-cds/"
+    },
+    {
+     "titulo": "É AMANHÃ! Starship decola pela 16ª vez e busca feito inédito; Olhar Digital transmite ao vivo",
+     "link": "https://olhardigital.com.br/2026/12/19/ciencia-e-espaco/e-amanha-starship-decola-pela-16a-vez-e-busca-feito-inedito-olhar-digital-transmite-ao-vivo/"
+    },
+    {
+     "titulo": "Controle de idade na internet para proteger filhos traz riscos; previna-se",
+     "link": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/19/filhos-protegidos-como-impedir-acesso-a-conteudo-inadequado-na-internet.ghtm"
+    },
+    {
+     "titulo": "Alundra ressurge de forma suspeita no Steam e pode desaparecer em breve",
+     "link": "https://www.adrenaline.com.br/games/alundra-ressurge-de-forma-suspeita-no-steam-e-pode-desaparecer-em-breve/"
+    },
+    {
+     "titulo": "Guia de sábado: a semana de verificar antes de confiar",
+     "link": "https://imasters.com.br/noticias/guia-de-sabado-a-semana-de-verificar-antes-de-confiar"
+    },
+    {
+     "titulo": "Bichinho virtual dos smartphones, Pou segue vivo",
+     "link": "https://www.mobiletime.com.br/museu-movel/18/12/2026/pou-bichinho-virtual/"
+    },
+    {
+     "titulo": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+     "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/"
+    },
+    {
+     "titulo": "Linux app support fixes one of the Googlebooks’ biggest problems",
+     "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab"
+    },
+    {
+     "titulo": "Mom sues Google, says Gemini urged teen daughter to run away",
+     "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
+    },
+    {
+     "titulo": "Best AT&T Plan (2026): From Value to Elite",
+     "link": "https://www.wired.com/story/best-atandt-plan/"
+    },
+    {
+     "titulo": "5 family-friendly Apple TV features you should know about",
+     "link": "https://www.engadget.com/2345124/family-friendly-apple-tv-features-should-know-about/"
+    },
+    {
+     "titulo": "iFixit Tears Down OLED iPad Mini, Bumps Up Repairability Score Slightly",
+     "link": "https://www.cnet.com/tech/computing/ipad-mini-oled-ifixit-teardown/"
+    },
+    {
+     "titulo": "My 6 favorite iPhone Shortcuts – now that iOS 27.3 makes them easier to create",
+     "link": "https://www.zdnet.com/tech/6-iphon-shortcuts-tips/"
+    },
+    {
+     "titulo": "DeeproteoX and the shift from protein structure to proteome dynamics",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcG1pdk5uWEpSUWljVE81UU9va2xWdkVwTHNkVVA4bi14WGVtYk5FbDliMEJrTUpBRDVnclJTZTQ4SVdVRDMxQVB0RFN2STFUeVlnRUMzMVdLbFA5UkNUc3hEUzd2QkVhYTBjUEVhWDB5TWlmMUJQT0NiNEpYZ250T1RLbExEbHBQXzFpVW1IcHNNR242LTNkcy1UOFBFLVBycG5B?oc=5"
+    },
+    {
+     "titulo": "US blacklists Megaspeed’s Indonesian unit and 46 more firms",
+     "link": "https://thenextweb.com/news/megaspeed-indonesia-entity-list-47-entities"
+    },
+    {
+     "titulo": "The best last-minute deals on digital subscriptions, streaming, and gift cards in Amazons Super Saturday sale",
+     "link": "https://mashable.com/tech/best-last-minute-christmas-amazon-super-saturday-digital-gifts-deals-2026"
+    },
+    {
+     "titulo": "Give yourself a game security primer with GDC's anti-cheat report",
+     "link": "https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report"
+    },
+    {
+     "titulo": "Jogador de GTA 6 descobriu que Jason está sendo perseguido no Capítulo 1, e os fãs têm uma ideia de quem poderia ser",
+     "link": "https://br.ign.com/grand-theft-auto-vi/158686/jogador-de-gta-6-descobriu-que-jason-esta-sendo-perseguido-no-capitulo-1-e-os-fas-tem-uma-ideia-de-q"
+    },
+    {
+     "titulo": "Redmi Note 18 Pro Max has its battery capacity officially confirmed",
+     "link": "https://www.gsmarena.com/redmi_note_18_pro_max_has_its_battery_capacity_officially_confirmed-news-75987.php"
+    },
+    {
+     "titulo": "Mesmo com caixa confirmado, trabalhadores da Oi seguem sem previsão de pagamento",
+     "link": "https://telesintese.com.br/mesmo-com-caixa-confirmado-trabalhadores-da-oi-seguem-sem-previsao-de-pagamento/"
+    },
+    {
+     "titulo": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+     "link": "https://news.ycombinator.com/item?id=50962809"
+    },
+    {
+     "titulo": "Boletim médico informa que estado de saúde de Sarney é estável",
+     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/boletim-medico-informa-que-estado-de-saude-de-sarney-e-estavel"
+    },
+    {
+     "titulo": "Comissão aprova reconhecimento de direitos previdenciários a mulheres da pesca artesanal",
+     "link": "https://www.camara.leg.br/noticias/1331588-comissao-aprova-reconhecimento-de-direitos-previdenciarios-a-mulheres-da-pesca-artesanal"
+    },
+    {
+     "titulo": "Senadores criticam suspensão de insumos importados para 'canetas emagrecedoras'",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/senadores-criticam-suspensao-de-insumos-importados-para-canetas-emagrecedoras"
+    },
+    {
+     "titulo": "Em entrega de casas em São Paulo e sem citar Tarcísio, Lula chama governador de ‘plagiador de projetos’",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/18/em-entrega-de-casas-em-sao-paulo-e-sem-citar-tarcisio-lula-chama-governador-de-plagiador-de-projetos.ghtml"
+    },
+    {
+     "titulo": "Em vídeo, Lula recria foto antiga tirada no sindicato no ABC",
+     "link": "https://www.poder360.com.br/poder-governo/em-video-lula-recria-foto-antiga-tirada-no-sindicato-no-abc/"
+    },
+    {
+     "titulo": "TRE-PR diz a Dino que só foi comunicado de decisão da 1ª Turma após início da diplomação de Deltan",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/tre-pr-diz-a-dino-que-so-foi-comunicado-de-decisao-da-1a-turma-apos-inicio-da-diplomacao-de-deltan.shtml"
+    },
+    {
+     "titulo": "Transação tributária exige transparência no cálculo da capacidade de pagamento",
+     "link": "https://www.jota.info/opiniao-e-analise/artigos/transacao-tributaria-exige-transparencia-no-calculo-da-capacidade-de-pagamento"
+    },
+    {
+     "titulo": "88+ top gen AI how-to guides for enterprise",
+     "link": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/"
+    },
+    {
+     "titulo": "OpenAI’s new voice agent can hear you say ‘stop’ and keep working anyway",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tcDNtRHBkQzZjZEUyS0ZycXl3YjhQMG9YbEh6VjlZUUhVaFE2UmJhNUtEMnhqXzVhRlp1eExLdkRKTkZ1cjBpbjIwS3Z5V3FVMzlwWVlfOXk?oc=5"
+    },
+    {
+     "titulo": "Melhor headset em 2026: 10 modelos para trabalho ou lazer",
+     "link": "https://tecnoblog.net/guias/melhor-headset/"
+    },
+    {
+     "titulo": "O que acontece quando você marca um e-mail como spam no Gmail?",
+     "link": "https://canaltech.com.br/apps/gmail-o-que-acontece-quando-marca-email-como-spam/"
+    },
+    {
+     "titulo": "O que a medalha oswaldo cruz diz sobre o futuro da divulgacao cientifica",
+     "link": "https://www.estadao.com.br/tecmundo/nunca-vi-1-cientista/o-que-a-medalha-oswaldo-cruz-diz-sobre-o-futuro-da-divulgacao-cientifica/"
+    },
+    {
+     "titulo": "Fire TV ou Roku? Veja uma seleção com os melhores dispositivos de streaming em promoção",
+     "link": "https://olhardigital.com.br/2026/12/19/reviews/fire-tv-ou-roku-veja-uma-selecao-com-os-melhores-dispositivos-de-streaming-em-promocao-2/"
+    },
+    {
+     "titulo": "Anthropic ultrapassa pela primeira vez os US$ 2 trilhőes em valor de mercado",
+     "link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/18/anthropic-ultrapassa-pela-primeira-vez-os-us-2-trilhoes-em-valor-de-mercado.htm"
+    },
+    {
+     "titulo": "Xbox e Skydance preparam filme de Halo e nova série de Warcraft",
+     "link": "https://www.adrenaline.com.br/games/xbox-e-skydance-preparam-filme-de-halo-e-nova-serie-de-warcraft/"
+    },
+    {
+     "titulo": "Google detalha o que controla a citação do seu site em respostas de IA e desmonta mitos de GEO",
+     "link": "https://imasters.com.br/seo/google-detalha-o-que-controla-a-citacao-do-seu-site-em-respostas-de-ia"
+    },
+    {
+     "titulo": "Operadoras latino-americanas demonstram interesse no Wi-Fi 7, revela MediaTek",
+     "link": "https://www.mobiletime.com.br/noticias/18/12/2026/mediatek-wi-fi-7/"
+    }
+   ],
+   "roteiro": "LEO: Sábado amanhecendo com o silêncio gostoso de fim de ano, mas nos bastidores dos servidores o clima ferveu. tá no ar a edição de hoje do seu podcast diário de tecnologia, sábado, 19 de dezembro de 2026. Aqui é o Leo, pronto pra ver o que tá pegando fogo no mundo real.\n\nANA: E eu sou a Ana. Chegando com aquele olhar atento pra quem gosta de prestar atenção naquilo que passa batido nas entrelinhas. Ontem a gente comentava como a inteligência artificial começou a desvendar mistérios da matemática pura e como isso já cutucava os alicerces da segurança. Pois não deu nem vinte e quatro horas e o mercado reagiu com força.\n\n---\n\nLEO: A Microsoft surpreendeu todo mundo ontem ao encurtar o prazo pra implementar criptografia pós-quântica em toda a infraestrutura crítica do Azure e em seus principais serviços. O prazo que antes era 2029 agora foi puxado direto pro fim de 2027.\n\nANA: Quem acompanha o ritmo do setor sabe que adiantar um cronograma desses em dois anos é quase uma manobra de emergência. O diretor de tecnologia do Azure, Mark Russinovich, deixou bem claro o motivo: o medo não é mais a chegada iminente do computador quântico de grande escala, mas o fato de modelos avançados de inteligência artificial estarem aprendendo a resolver a álgebra complexa que sustenta os algoritmos de segurança tradicionais.\n\nLEO: É aquela velha história: a matemática que a gente achava que levaria bilhões de anos pra ser calculada por humanos pode ser contornada por atalhos algorítmicos. A Amazon também avisou que migra seus serviços até março, e as duas empresas assinaram um manifesto conjunto com a agência de segurança americana pedindo pressa aos clientes.\n\nANA: A solução imediata que a Microsoft vai adotar é a criptografia híbrida, amarrando chaves tradicionais com novos algoritmos resistentes a ataques quânticos. Mas há um detalhe que pouca gente considerou: se alguém interceptou e guardou seu tráfego criptografado nos últimos anos esperando uma brecha futura, nenhuma atualização feita hoje recupera o sigilo desse passado. A corrida agora é pra proteger o que ainda vai trafegar.\n\n---\n\nLEO: Mudando de ambiente, quem tá botando agentes autônomos pra escrever e refatorar código em repositórios corporativos gigantes começou a sentir uma dor muito específica no bolso: a conta de tokens disparando sem parar.\n\nANA: O Google Cloud decidiu atacar esse ralo de dinheiro lançando o Spanner Code Graph, uma ferramenta de código aberto que mapeia a arquitetura de sistemas complexos. O problema atual é que esses assistentes gastam milhares de tokens lendo arquivos desnecessários só pra entender onde cada função se conecta antes de sugerir uma linha de comando.\n\nLEO: O SpannerCG constrói um índice visual de dependências direto no Spanner. Em vez de varrer o repositório no escuro como alguém procurando chave no quarto sem luz, o modelo consulta direto o grafo das dependências e vai cirurgicamente no arquivo certo.\n\nANA: Isso reduz o consumo de tokens em benchmarks pesados e diminui o tempo de espera das tarefas. Pra completar o alívio no bolso dos desenvolvedores, a Cloudflare também liberou em fase de testes uma trava de gastos pra Workers e Durable Objects, pausando a execução do código automaticamente antes que um loop infinito estoure o orçamento da equipe no cartão.\n\n---\n\nLEO: No radar de games, a divisão de jogos da Microsoft resolveu dobrar a aposta em Hollywood e anunciou uma parceria pesada com a Skydance pra levar duas das suas maiores propriedades intelectuais pras telas.\n\nANA: Vai sair do papel um longa-metragem de Halo feito especialmente pro cinema e uma série de televisão ambientada no riquíssimo universo de Warcraft. A produção da série ficou a cargo da Kilter Films, a mesma equipe criativa de Jonathan Nolan e Lisa Joy que acabou de consagrar a adaptação de Fallout.\n\nLEO: Essa virada é fascinante porque Warcraft já teve um filme com orçamento estratosférico há dez anos que não engatou sequência, e a série anterior de Halo gerou bastante debate entre os fãs. Entregar a chave da franquia pros mesmos criadores de Fallout mostra que a divisão da Microsoft aprendeu que respeitar o cânone do jogo rende bem mais bilheteria.\n\nANA: Quando você entrega um mundo complexo pra quem realmente entende a dinâmica e o peso emocional dos personagens, a adaptação ganha vida própria. O público gamer não aceita mais casca rasa com nome de grife colado por cima.\n\n---\n\nLEO: Dando uma espiada no mercado de celulares, parece que a briga das fabricantes chinesas por autonomia de bateria perdeu totalmente a timidez.\n\nANA: A Xiaomi confirmou oficialmente que o futuro Redmi Note 18 Pro Max vai chegar ao mercado nos próximos dias equipado com uma bateria de dez mil e oitenta miliamperes-hora. É a maior capacidade já colocada em um aparelho dessa categoria, acompanhada de carregamento de sessenta e sete watts e suporte a carga reversa de vinte e dois watts.\n\nLEO: Isso significa que o celular vira praticamente uma bateria portátil que você usa pra carregar o fone de ouvido ou até o aparelho de um colega sem passar aperto. Enquanto isso, fotos reais do dobrável Razr Flex 27 da Motorola vazaram na rede revelando um vinco quase imperceptível na tela interna, apostando que o acabamento refinado vai atrair quem ainda resiste a comprar celular que dobra no meio.\n\n---\n\nLEO: No cenário político de Brasília, a discussão sobre o Marco Legal da Inteligência Artificial esquentou muito nas últimas horas, depois que a votação no plenário da Câmara acabou adiada para a próxima semana.\n\nANA: O relator da proposta na Câmara, deputado Aguinaldo Ribeiro, apresentou um relatório substitutivo que alterou mais de oitenta por cento da versão aprovada pelo Senado. A principal mudança retira a coordenação regulatória da Autoridade Nacional de Proteção de Dados, a ANPD, e transfere esse poder para um comitê vinculado diretamente à Casa Civil da Presidência da República.\n\nLEO: Especialistas de entidades como o ITS-Rio e a Data Privacy Brasil apontaram que essa troca centraliza o comando político das normas e esvazia a autonomia técnica da agência, que passaria a atuar como secretaria-executiva. Por outro lado, defensores da mudança argumentam que a gestão de inteligência artificial mexe com indústria, saúde e defesa, exigindo uma coordenação interministerial mais ampla antes de qualquer punição.\n\nANA: Paralelamente a esse debate, a Advocacia-Geral da União ingressou com uma ação civil pública contra a Meta e a empresa dona do TikTok. A AGU pede a devolução de três milhões de reais que teriam sido arrecadados com anúncios impulsionando plataformas de apostas ilegais após a vigência da proibição dessas plataformas no país, além de cobrar indenização por danos coletivos.\n\n---\n\nLEO: Abrindo a nossa rodada rápida, o Google colocou na praça o modelo Gemini Helium, voltado pra tarefas pesadas de programação e automação por agentes, prometendo respostas até duas vezes mais rápidas e com uma redução considerável no custo por chamada.\n\nANA: E no mercado de capitais americano, a Anthropic superou a marca simbólica de dois trilhões de dólares em valor de mercado em Wall Street, impulsionada pela adoção acelerada de suas ferramentas corporativas.\n\nLEO: Fechando a rodada, o Google concluiu sua grande atualização de algoritmo de busca de dezembro, deixando claro que táticas artificiais como arquivos de texto desenhados pra atrair inteligência artificial não têm peso na hora de escolher quais fontes aparecem nas respostas resumidas.\n\n---\n\nLEO: Sabe aquele ponto que a gente comentou na manchete sobre a migração de segurança da nuvem? O termo que o pessoal mais usou foi criptografia híbrida, e eu queria entender como duas chaves conversam sem transformar o sistema numa lentidão insuportável.\n\nANA: Imagina que você vai trancar a porta da sua casa e decide colocar duas fechaduras bem diferentes. A primeira usa a chave comum de metal que todo mundo já conhece há décadas, super confiável e muito rápida de girar. A segunda é uma fechadura digital novinha, feita com um segredo matemático completamente diferente, projetado pra resistir até se alguém tentar arrombar com uma ferramenta quântica no futuro.\n\nLEO: E pra invadir a casa o invasor teria que arrombar as duas ao mesmo tempo, certo?\n\nANA: Essa é a lógica. O seu arquivo é protegido pelos dois métodos simultaneamente. Se um dia alguém provar que a chave tradicional ficou frágil por causa de uma descoberta matemática inesperada, a segunda camada segura o tranco sem que você precise reescrever o sistema inteiro às pressas.\n\n---\n\nLEO: É bom ver a infraestrutura se blindando antes que o estrago aconteça. Por hoje o nosso expediente tá entregue, aproveitem o sábado e a gente se encontra amanhã com mais tecnologia.\n\nANA: Descansa a cabeça, cuida das suas chaves de acesso e até a próxima.",
+   "manchete": "Microsoft antecipa meta de criptografia pós-quântica para 2027",
    "audio_ok": true,
    "apresentadores": [
     "Ana",
